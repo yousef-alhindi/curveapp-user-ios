@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Montserrat-Bold.otf">
+            <string>Montserrat-Bold</string>
+        </array>
+        <array key="Montserrat-Medium.otf">
+            <string>Montserrat-Medium</string>
+        </array>
+        <array key="Montserrat-Regular.otf">
+            <string>Montserrat-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="326" id="KGk-i7-Jjw" customClass="DeitPackageTableCell" customModule="CurveUserApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="419" height="326"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="419" height="326"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Pis-G3-IKS" customClass="CustomView" customModule="CurveUserApp" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="12.666666666666657" width="419" height="301"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="food_package" translatesAutoresizingMaskIntoConstraints="NO" id="9eD-Aj-9r2">
+                                <rect key="frame" x="0.0" y="0.0" width="419" height="149"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="149" id="j0g-7k-oWN"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Diet Package" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2aT-eg-i1O">
+                                <rect key="frame" x="12" y="161" width="98.333333333333329" height="16.333333333333343"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="14"/>
+                                <color key="textColor" name="textGrayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" ambiguous="YES" contentHorizontalAlignment="right" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vee-gz-dNh">
+                                <rect key="frame" x="327" y="156.66666666666666" width="80" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="80" id="Rfg-iD-g0f"/>
+                                    <constraint firstAttribute="height" constant="25" id="lzi-31-2mv"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="12"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="View Menu">
+                                    <color key="titleColor" red="0.20000000000000001" green="0.74117647058823533" blue="0.5490196078431373" alpha="1" colorSpace="calibratedRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="btnTapViewMore:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="ZZX-om-1Lh"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MbJ-gg-Cve">
+                                <rect key="frame" x="12" y="185.33333333333334" width="395" height="28"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="12"/>
+                                <color key="textColor" name="grayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" image="dotted_line" translatesAutoresizingMaskIntoConstraints="NO" id="ZzB-ps-bwm">
+                                <rect key="frame" x="12" y="221.33333333333334" width="395" height="1"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="eN7-dN-lUN"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="T &amp; C     Lorem ipsum dolor sit amet, consetetur" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OQG-Iz-Lq1">
+                                <rect key="frame" x="12" y="230.33333333333334" width="395" height="14"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="12"/>
+                                <color key="textColor" name="grayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4lG-Qa-RMn" customClass="CustomView" customModule="CurveUserApp" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="253" width="419" height="48"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="ClG-tN-rIA">
+                                        <rect key="frame" x="0.0" y="0.0" width="419" height="48"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gQa-iA-Ge3">
+                                                <rect key="frame" x="0.0" y="0.0" width="209.66666666666666" height="48"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nJO-sX-1Hz" customClass="CustomButton" customModule="CurveUserApp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="0.0" width="209.66666666666666" height="48"/>
+                                                        <color key="backgroundColor" red="0.96470588235294119" green="0.96470588235294119" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <fontDescription key="fontDescription" name="Montserrat-Medium" family="Montserrat" pointSize="14"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Weekly">
+                                                            <color key="titleColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        </state>
+                                                        <connections>
+                                                            <action selector="btnTapWeekly:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="iLl-mQ-cwL"/>
+                                                        </connections>
+                                                    </button>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cez-og-DSi">
+                                                        <rect key="frame" x="208.66666666666666" y="14" width="1" height="20"/>
+                                                        <color key="backgroundColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" constant="1" id="S1m-sI-CVN"/>
+                                                            <constraint firstAttribute="height" constant="20" id="wSr-Me-AdJ"/>
+                                                        </constraints>
+                                                    </view>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="nJO-sX-1Hz" firstAttribute="top" secondItem="gQa-iA-Ge3" secondAttribute="top" id="0qF-Wz-OXj"/>
+                                                    <constraint firstItem="cez-og-DSi" firstAttribute="trailing" secondItem="nJO-sX-1Hz" secondAttribute="trailing" id="Ebv-Pb-XId"/>
+                                                    <constraint firstAttribute="bottom" secondItem="nJO-sX-1Hz" secondAttribute="bottom" id="Jva-R2-Txu"/>
+                                                    <constraint firstAttribute="trailing" secondItem="nJO-sX-1Hz" secondAttribute="trailing" id="TyD-Uc-kfh"/>
+                                                    <constraint firstItem="cez-og-DSi" firstAttribute="centerY" secondItem="nJO-sX-1Hz" secondAttribute="centerY" id="fLK-iM-7Jg"/>
+                                                    <constraint firstItem="nJO-sX-1Hz" firstAttribute="leading" secondItem="gQa-iA-Ge3" secondAttribute="leading" id="gaS-BK-1k7"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="G63-7b-fFb">
+                                                <rect key="frame" x="209.66666666666663" y="0.0" width="209.33333333333337" height="48"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xuu-3B-gxG">
+                                                        <rect key="frame" x="0.0" y="0.0" width="209.33333333333334" height="48"/>
+                                                        <color key="backgroundColor" red="0.96470588235294119" green="0.96470588235294119" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <fontDescription key="fontDescription" name="Montserrat-Medium" family="Montserrat" pointSize="14"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Monthly">
+                                                            <color key="titleColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        </state>
+                                                        <connections>
+                                                            <action selector="btnTapMonthly:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="pxZ-O9-NNl"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="trailing" secondItem="xuu-3B-gxG" secondAttribute="trailing" id="4iz-zz-i6K"/>
+                                                    <constraint firstItem="xuu-3B-gxG" firstAttribute="top" secondItem="G63-7b-fFb" secondAttribute="top" id="IUa-0W-tun"/>
+                                                    <constraint firstItem="xuu-3B-gxG" firstAttribute="leading" secondItem="G63-7b-fFb" secondAttribute="leading" id="J92-nN-Ujw"/>
+                                                    <constraint firstAttribute="bottom" secondItem="xuu-3B-gxG" secondAttribute="bottom" id="hbZ-4f-Cyc"/>
+                                                </constraints>
+                                            </view>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="ClG-tN-rIA" firstAttribute="top" secondItem="4lG-Qa-RMn" secondAttribute="top" id="3OZ-dr-52d"/>
+                                    <constraint firstAttribute="trailing" secondItem="ClG-tN-rIA" secondAttribute="trailing" id="dEG-AC-pTW"/>
+                                    <constraint firstItem="ClG-tN-rIA" firstAttribute="leading" secondItem="4lG-Qa-RMn" secondAttribute="leading" id="dYL-el-w7d"/>
+                                    <constraint firstAttribute="bottom" secondItem="ClG-tN-rIA" secondAttribute="bottom" id="eg0-cU-Nmm"/>
+                                    <constraint firstAttribute="height" constant="48" id="xc8-my-W7P"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="vee-gz-dNh" secondAttribute="trailing" constant="12" id="1An-DH-dff"/>
+                            <constraint firstItem="9eD-Aj-9r2" firstAttribute="leading" secondItem="Pis-G3-IKS" secondAttribute="leading" id="1N4-qk-ZZa"/>
+                            <constraint firstItem="4lG-Qa-RMn" firstAttribute="leading" secondItem="Pis-G3-IKS" secondAttribute="leading" id="5JB-WP-RDx"/>
+                            <constraint firstItem="ZzB-ps-bwm" firstAttribute="leading" secondItem="MbJ-gg-Cve" secondAttribute="leading" id="852-h2-PFS"/>
+                            <constraint firstAttribute="trailing" secondItem="9eD-Aj-9r2" secondAttribute="trailing" id="DB8-jC-epn"/>
+                            <constraint firstItem="ZzB-ps-bwm" firstAttribute="trailing" secondItem="MbJ-gg-Cve" secondAttribute="trailing" id="Ixn-zm-6Kw"/>
+                            <constraint firstAttribute="trailing" secondItem="MbJ-gg-Cve" secondAttribute="trailing" constant="12" id="NDN-7e-ayk"/>
+                            <constraint firstItem="ZzB-ps-bwm" firstAttribute="top" secondItem="MbJ-gg-Cve" secondAttribute="bottom" constant="8" id="NqN-wR-jDG"/>
+                            <constraint firstItem="OQG-Iz-Lq1" firstAttribute="leading" secondItem="ZzB-ps-bwm" secondAttribute="leading" id="Ocr-DS-VYU"/>
+                            <constraint firstItem="vee-gz-dNh" firstAttribute="centerY" secondItem="2aT-eg-i1O" secondAttribute="centerY" id="VG9-Jp-yLd"/>
+                            <constraint firstAttribute="trailing" secondItem="4lG-Qa-RMn" secondAttribute="trailing" id="ZL7-EK-P7x"/>
+                            <constraint firstAttribute="bottom" secondItem="4lG-Qa-RMn" secondAttribute="bottom" id="bB0-Ul-Vgk"/>
+                            <constraint firstItem="4lG-Qa-RMn" firstAttribute="top" secondItem="OQG-Iz-Lq1" secondAttribute="bottom" constant="12" id="ciE-Kl-TsW"/>
+                            <constraint firstItem="MbJ-gg-Cve" firstAttribute="top" secondItem="2aT-eg-i1O" secondAttribute="bottom" constant="8" id="dXX-iT-dha"/>
+                            <constraint firstItem="OQG-Iz-Lq1" firstAttribute="top" secondItem="ZzB-ps-bwm" secondAttribute="bottom" constant="8" id="fct-sW-aWi"/>
+                            <constraint firstItem="2aT-eg-i1O" firstAttribute="leading" secondItem="Pis-G3-IKS" secondAttribute="leading" constant="12" id="gcU-yH-OIb"/>
+                            <constraint firstItem="2aT-eg-i1O" firstAttribute="top" secondItem="9eD-Aj-9r2" secondAttribute="bottom" constant="12" id="lez-oE-jP2"/>
+                            <constraint firstItem="9eD-Aj-9r2" firstAttribute="top" secondItem="Pis-G3-IKS" secondAttribute="top" id="qsc-td-vSt"/>
+                            <constraint firstItem="OQG-Iz-Lq1" firstAttribute="trailing" secondItem="ZzB-ps-bwm" secondAttribute="trailing" id="rqZ-gk-X7a"/>
+                            <constraint firstItem="MbJ-gg-Cve" firstAttribute="leading" secondItem="2aT-eg-i1O" secondAttribute="leading" id="vqf-rv-eSG"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="25"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="Pis-G3-IKS" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="12.5" id="3YW-9m-B8q"/>
+                    <constraint firstAttribute="bottom" secondItem="Pis-G3-IKS" secondAttribute="bottom" constant="12.5" id="m7C-DY-pWv"/>
+                    <constraint firstItem="Pis-G3-IKS" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="oxD-AW-SKt"/>
+                    <constraint firstAttribute="trailing" secondItem="Pis-G3-IKS" secondAttribute="trailing" id="rZ6-vC-pCe"/>
+                </constraints>
+                <userDefinedRuntimeAttributes>
+                    <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                </userDefinedRuntimeAttributes>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnMonthly" destination="xuu-3B-gxG" id="2U4-t2-xBI"/>
+                <outlet property="btnWeekly" destination="nJO-sX-1Hz" id="zm2-kq-ZiL"/>
+                <outlet property="imgPackage" destination="9eD-Aj-9r2" id="baF-hI-TVM"/>
+                <outlet property="lblDescription" destination="MbJ-gg-Cve" id="bPS-Oh-LHH"/>
+                <outlet property="lblName" destination="2aT-eg-i1O" id="sHy-Wx-2bR"/>
+                <outlet property="lblTermAndCondition" destination="OQG-Iz-Lq1" id="JPt-43-RVF"/>
+            </connections>
+            <point key="canvasLocation" x="205.34351145038167" y="88.028169014084511"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="nJO-sX-1Hz">
+            <size key="intrinsicContentSize" width="53" height="30"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="dotted_line" width="335" height="1"/>
+        <image name="food_package" width="160" height="88"/>
+        <namedColor name="grayColor">
+            <color red="0.61568627450980395" green="0.61568627450980395" blue="0.61568627450980395" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="textGrayColor">
+            <color red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

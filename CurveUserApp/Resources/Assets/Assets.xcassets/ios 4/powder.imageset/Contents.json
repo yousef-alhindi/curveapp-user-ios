@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "dymatize-iso100-whey-protein-powder-edc7878460354c63bfc653eed9a6bfce (1).png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "dymatize-iso100-whey-protein-powder-edc7878460354c63bfc653eed9a6bfce (1)@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "dymatize-iso100-whey-protein-powder-edc7878460354c63bfc653eed9a6bfce (1)@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

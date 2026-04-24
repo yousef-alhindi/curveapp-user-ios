@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Montserrat-Medium.otf">
+            <string>Montserrat-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="119" id="KGk-i7-Jjw" customClass="FoodItemRatingTableViewCell" customModule="CurveUserApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="353" height="119"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="353" height="119"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c24-rd-fWo">
+                        <rect key="frame" x="0.0" y="0.0" width="353" height="119"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Item 1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zAE-DK-lWT">
+                                <rect key="frame" x="158.33333333333334" y="0.0" width="36.333333333333343" height="41"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Medium" family="Montserrat" pointSize="12"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="25" translatesAutoresizingMaskIntoConstraints="NO" id="z0I-JO-kIh">
+                                <rect key="frame" x="140" y="53" width="73" height="25"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IZ3-ir-aUD" customClass="CustomButton" customModule="CurveUserApp" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="24" height="25"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" image="like_w">
+                                            <color key="titleColor" name="redColor"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="btnTapLike:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="CvZ-bp-zG8"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uen-zQ-Fl4" customClass="CustomButton" customModule="CurveUserApp" customModuleProvider="target">
+                                        <rect key="frame" x="49" y="0.0" width="24" height="25"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" image="unlike_w">
+                                            <color key="titleColor" name="redColor"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="btnTapDislike:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="BRe-c9-DdL"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="73" id="CTx-tD-Ujg"/>
+                                    <constraint firstAttribute="height" constant="25" id="DD6-oV-hQv"/>
+                                </constraints>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BqH-OX-B5r">
+                                <rect key="frame" x="32" y="98" width="289" height="1"/>
+                                <color key="backgroundColor" name="DEDEDE"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="Tgd-La-ecU"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="z0I-JO-kIh" firstAttribute="top" secondItem="zAE-DK-lWT" secondAttribute="bottom" constant="12" id="9qO-Nj-xsQ"/>
+                            <constraint firstItem="zAE-DK-lWT" firstAttribute="centerX" secondItem="c24-rd-fWo" secondAttribute="centerX" id="JWe-U3-Lnt"/>
+                            <constraint firstAttribute="trailing" secondItem="BqH-OX-B5r" secondAttribute="trailing" constant="32" id="bQH-o7-NvP"/>
+                            <constraint firstAttribute="bottom" secondItem="BqH-OX-B5r" secondAttribute="bottom" constant="20" id="eY3-JU-hLd"/>
+                            <constraint firstItem="zAE-DK-lWT" firstAttribute="top" secondItem="c24-rd-fWo" secondAttribute="top" id="foD-0s-yGD"/>
+                            <constraint firstItem="z0I-JO-kIh" firstAttribute="centerX" secondItem="zAE-DK-lWT" secondAttribute="centerX" id="jgf-Gu-rUG"/>
+                            <constraint firstItem="BqH-OX-B5r" firstAttribute="top" secondItem="z0I-JO-kIh" secondAttribute="bottom" constant="20" id="uZh-we-d5h"/>
+                            <constraint firstItem="BqH-OX-B5r" firstAttribute="leading" secondItem="c24-rd-fWo" secondAttribute="leading" constant="32" id="yCa-Am-zfT"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="c24-rd-fWo" secondAttribute="bottom" id="HUh-LO-jKZ"/>
+                    <constraint firstAttribute="trailing" secondItem="c24-rd-fWo" secondAttribute="trailing" id="ekK-Nv-1te"/>
+                    <constraint firstItem="c24-rd-fWo" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="uRL-H6-T4q"/>
+                    <constraint firstItem="c24-rd-fWo" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="zMR-un-cIs"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnDislikeRating" destination="uen-zQ-Fl4" id="GN6-NH-BQO"/>
+                <outlet property="btnLikeRating" destination="IZ3-ir-aUD" id="fzF-0B-l2O"/>
+                <outlet property="lblDishName" destination="zAE-DK-lWT" id="eCU-3E-t9P"/>
+            </connections>
+            <point key="canvasLocation" x="154.96183206106869" y="15.140845070422536"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="IZ3-ir-aUD">
+            <size key="intrinsicContentSize" width="24" height="24.666666666666668"/>
+        </designable>
+        <designable name="uen-zQ-Fl4">
+            <size key="intrinsicContentSize" width="24" height="24.666666666666668"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="like_w" width="24" height="24.666666030883789"/>
+        <image name="unlike_w" width="24" height="24.666666030883789"/>
+        <namedColor name="DEDEDE">
+            <color red="0.87058823529411766" green="0.87058823529411766" blue="0.87058823529411766" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="redColor">
+            <color red="0.91764705882352937" green="0.2627450980392157" blue="0.20784313725490197" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

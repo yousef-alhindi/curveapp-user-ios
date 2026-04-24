@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Montserrat-Regular.otf">
+            <string>Montserrat-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="RestroCuisineCollectionCell" customModule="CurveUserApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="86" height="44"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="86" height="44"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OGY-aR-SIJ">
+                        <rect key="frame" x="0.0" y="0.0" width="86" height="44"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="North Indian" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cpq-T4-ibr">
+                                <rect key="frame" x="0.0" y="16.333333333333332" width="64" height="11.666666666666668"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="10"/>
+                                <color key="textColor" name="grayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pVc-XB-aRY">
+                                <rect key="frame" x="70" y="16" width="1" height="12"/>
+                                <color key="backgroundColor" systemColor="systemGray5Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="1" id="MdH-xc-iCd"/>
+                                    <constraint firstAttribute="height" constant="12" id="N21-w3-KpH"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="cpq-T4-ibr" firstAttribute="leading" secondItem="OGY-aR-SIJ" secondAttribute="leading" id="H0N-34-eAh"/>
+                            <constraint firstItem="pVc-XB-aRY" firstAttribute="leading" secondItem="cpq-T4-ibr" secondAttribute="trailing" constant="6" id="OOc-QE-3Ch"/>
+                            <constraint firstAttribute="trailing" secondItem="pVc-XB-aRY" secondAttribute="trailing" constant="15" id="jTB-wm-2dT"/>
+                            <constraint firstItem="pVc-XB-aRY" firstAttribute="centerY" secondItem="cpq-T4-ibr" secondAttribute="centerY" id="qaF-Iz-wl8"/>
+                            <constraint firstItem="cpq-T4-ibr" firstAttribute="centerY" secondItem="OGY-aR-SIJ" secondAttribute="centerY" id="zDJ-fO-VId"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="OGY-aR-SIJ" secondAttribute="trailing" id="5CS-DN-PrM"/>
+                <constraint firstItem="OGY-aR-SIJ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="EmF-Dj-E2o"/>
+                <constraint firstItem="OGY-aR-SIJ" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="fJo-jc-8mR"/>
+                <constraint firstAttribute="bottom" secondItem="OGY-aR-SIJ" secondAttribute="bottom" id="wY9-T6-fOl"/>
+            </constraints>
+            <size key="customSize" width="86" height="44"/>
+            <connections>
+                <outlet property="lblCategoryName" destination="cpq-T4-ibr" id="10e-Cc-rDV"/>
+                <outlet property="viewSeperator" destination="pVc-XB-aRY" id="BRQ-tz-Tkm"/>
+            </connections>
+            <point key="canvasLocation" x="125.19083969465649" y="-13.380281690140846"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="grayColor">
+            <color red="0.61568627450980395" green="0.61568627450980395" blue="0.61568627450980395" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray5Color">
+            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

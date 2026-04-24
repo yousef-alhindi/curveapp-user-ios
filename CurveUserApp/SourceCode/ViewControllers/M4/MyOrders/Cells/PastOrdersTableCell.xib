@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Montserrat-Bold.otf">
+            <string>Montserrat-Bold</string>
+        </array>
+        <array key="Montserrat-Medium.otf">
+            <string>Montserrat-Medium</string>
+        </array>
+        <array key="Montserrat-SemiBold.otf">
+            <string>Montserrat-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="174" id="KGk-i7-Jjw" customClass="PastOrdersTableCell" customModule="CurveUserApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="374" height="174"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="374" height="174"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FGq-DQ-u9d">
+                        <rect key="frame" x="20" y="0.0" width="334" height="174"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Completed" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mor-7M-7Bx">
+                                <rect key="frame" x="12" y="20" width="92.666666666666671" height="19.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Silver Spoons" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mdE-C1-jXT">
+                                <rect key="frame" x="12" y="51.666666666666657" width="98.666666666666671" height="17.333333333333343"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Total Items: 3" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pjb-UK-RXu">
+                                <rect key="frame" x="255" y="54.333333333333329" width="67" height="12.333333333333329"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Medium" family="Montserrat" pointSize="10"/>
+                                <color key="textColor" name="grayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="24 feb 2024 I 10 PM" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Yq-gg-3U5">
+                                <rect key="frame" x="11.999999999999993" y="77" width="116.33333333333331" height="14.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Medium" family="Montserrat" pointSize="12"/>
+                                <color key="textColor" name="grayColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="KD 200" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2B8-MG-SiF">
+                                <rect key="frame" x="261" y="74.666666666666657" width="61" height="19.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Order ID :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tpK-HG-VYc">
+                                <rect key="frame" x="12" y="101.66666666666669" width="70.333333333333329" height="17.333333333333329"/>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="dotted_line" translatesAutoresizingMaskIntoConstraints="NO" id="QVT-Xa-mgv">
+                                <rect key="frame" x="12" y="112" width="310" height="2"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="2" id="7dH-zH-n5Q"/>
+                                </constraints>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="QwX-fd-L9Q">
+                                <rect key="frame" x="104" y="130" width="218" height="28"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bda-7k-soO" customClass="CustomButton" customModule="CurveUserApp" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="105" height="28"/>
+                                        <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="calibratedRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="105" id="Klk-h4-rTG"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="Montserrat-SemiBold" family="Montserrat" pointSize="12"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Rate Order">
+                                            <color key="titleColor" name="greenColor"/>
+                                        </state>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="14"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="btnTapRateOrder:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="cLN-vx-Fw0"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bc1-lm-qbY" customClass="CustomButton" customModule="CurveUserApp" customModuleProvider="target">
+                                        <rect key="frame" x="113" y="0.0" width="105" height="28"/>
+                                        <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="calibratedRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="105" id="fFq-L0-QE1"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="Montserrat-SemiBold" family="Montserrat" pointSize="12"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="View Order">
+                                            <color key="titleColor" name="textGrayColor"/>
+                                        </state>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="14"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="btnTapViewOrder:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="RK9-E3-MXY"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="28" id="Jzd-nG-UES"/>
+                                </constraints>
+                            </stackView>
+                            <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ada-sP-dmD" customClass="CosmosView" customModule="Cosmos">
+                                <rect key="frame" x="12" y="136" width="104" height="16"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="104" id="Ve9-Wn-ZTg"/>
+                                    <constraint firstAttribute="height" constant="16" id="jgq-t1-ORK"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="totalStars">
+                                        <integer key="value" value="5"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="starSize">
+                                        <real key="value" value="16"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="image" keyPath="filledImage" value="rating_star_yellow_fill"/>
+                                    <userDefinedRuntimeAttribute type="image" keyPath="emptyImage" value="rating_star_grey"/>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Mor-7M-7Bx" firstAttribute="leading" secondItem="FGq-DQ-u9d" secondAttribute="leading" constant="12" id="1dQ-IY-QKb"/>
+                            <constraint firstItem="Mor-7M-7Bx" firstAttribute="top" secondItem="FGq-DQ-u9d" secondAttribute="top" constant="20" id="1ub-lS-2pQ"/>
+                            <constraint firstAttribute="trailing" secondItem="2B8-MG-SiF" secondAttribute="trailing" constant="12" id="3h3-Kb-1B5"/>
+                            <constraint firstItem="mdE-C1-jXT" firstAttribute="leading" secondItem="Mor-7M-7Bx" secondAttribute="leading" id="6hz-XE-ffY"/>
+                            <constraint firstItem="1Yq-gg-3U5" firstAttribute="top" secondItem="mdE-C1-jXT" secondAttribute="bottom" constant="8" id="BDx-TB-Ts3"/>
+                            <constraint firstItem="1Yq-gg-3U5" firstAttribute="leading" secondItem="mdE-C1-jXT" secondAttribute="leading" id="Irm-FO-G21"/>
+                            <constraint firstItem="pjb-UK-RXu" firstAttribute="centerY" secondItem="mdE-C1-jXT" secondAttribute="centerY" id="Q4l-wq-AIK"/>
+                            <constraint firstItem="tpK-HG-VYc" firstAttribute="leading" secondItem="1Yq-gg-3U5" secondAttribute="leading" id="VQl-Tb-wB0"/>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="QwX-fd-L9Q" secondAttribute="bottom" constant="16" id="ZQP-G9-hZ0"/>
+                            <constraint firstItem="QVT-Xa-mgv" firstAttribute="top" secondItem="tpK-HG-VYc" secondAttribute="bottom" constant="20" id="dsw-wZ-2P6"/>
+                            <constraint firstItem="ada-sP-dmD" firstAttribute="centerY" secondItem="QwX-fd-L9Q" secondAttribute="centerY" id="ebk-PC-Qdd"/>
+                            <constraint firstAttribute="trailing" secondItem="QwX-fd-L9Q" secondAttribute="trailing" constant="12" id="f6l-xH-z59"/>
+                            <constraint firstItem="2B8-MG-SiF" firstAttribute="centerY" secondItem="1Yq-gg-3U5" secondAttribute="centerY" id="gDZ-oT-mfr"/>
+                            <constraint firstItem="QVT-Xa-mgv" firstAttribute="trailing" secondItem="2B8-MG-SiF" secondAttribute="trailing" id="jnN-jl-4FY"/>
+                            <constraint firstItem="ada-sP-dmD" firstAttribute="leading" secondItem="1Yq-gg-3U5" secondAttribute="leading" id="jy4-RC-8aN"/>
+                            <constraint firstItem="tpK-HG-VYc" firstAttribute="top" secondItem="1Yq-gg-3U5" secondAttribute="bottom" constant="15" id="k9y-qC-rcx"/>
+                            <constraint firstItem="QVT-Xa-mgv" firstAttribute="leading" secondItem="1Yq-gg-3U5" secondAttribute="leading" id="meg-wI-Epp"/>
+                            <constraint firstItem="QwX-fd-L9Q" firstAttribute="top" secondItem="QVT-Xa-mgv" secondAttribute="bottom" constant="16" id="nKI-hf-7Qn"/>
+                            <constraint firstItem="mdE-C1-jXT" firstAttribute="top" secondItem="Mor-7M-7Bx" secondAttribute="bottom" constant="12" id="sUy-2K-dVr"/>
+                            <constraint firstAttribute="trailing" secondItem="pjb-UK-RXu" secondAttribute="trailing" constant="12" id="sxw-MU-phz"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="FGq-DQ-u9d" secondAttribute="trailing" constant="20" id="1o5-Lm-EUD"/>
+                    <constraint firstAttribute="bottom" secondItem="FGq-DQ-u9d" secondAttribute="bottom" id="HOZ-iB-nLw"/>
+                    <constraint firstItem="FGq-DQ-u9d" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="ZjQ-2q-Xb9"/>
+                    <constraint firstItem="FGq-DQ-u9d" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="gCx-hp-hCL"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnRateOrder" destination="bda-7k-soO" id="ZPh-qv-ac2"/>
+                <outlet property="btnViewOrder" destination="bc1-lm-qbY" id="Ho4-AI-qE8"/>
+                <outlet property="lblDateTime" destination="1Yq-gg-3U5" id="9x9-aW-DJX"/>
+                <outlet property="lblOrderId" destination="tpK-HG-VYc" id="bCb-iS-fKO"/>
+                <outlet property="lblOrderStauts" destination="Mor-7M-7Bx" id="sqo-oF-gfY"/>
+                <outlet property="lblPrice" destination="2B8-MG-SiF" id="079-Fu-Ilr"/>
+                <outlet property="lblRestroName" destination="mdE-C1-jXT" id="4DQ-wF-LXF"/>
+                <outlet property="lblTotalItems" destination="pjb-UK-RXu" id="IeX-Vr-JVm"/>
+                <outlet property="viewRating" destination="ada-sP-dmD" id="PP8-gY-tGw"/>
+            </connections>
+            <point key="canvasLocation" x="170.99236641221373" y="34.507042253521128"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="ada-sP-dmD">
+            <size key="intrinsicContentSize" width="100" height="16"/>
+        </designable>
+        <designable name="bc1-lm-qbY">
+            <size key="intrinsicContentSize" width="70" height="27"/>
+        </designable>
+        <designable name="bda-7k-soO">
+            <size key="intrinsicContentSize" width="68" height="27"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="dotted_line" width="335" height="1"/>
+        <image name="rating_star_grey" width="16" height="15.333333015441895"/>
+        <image name="rating_star_yellow_fill" width="16" height="15.333333015441895"/>
+        <namedColor name="grayColor">
+            <color red="0.61568627450980395" green="0.61568627450980395" blue="0.61568627450980395" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="greenColor">
+            <color red="0.20000000000000001" green="0.74117647058823533" blue="0.5490196078431373" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="textGrayColor">
+            <color red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

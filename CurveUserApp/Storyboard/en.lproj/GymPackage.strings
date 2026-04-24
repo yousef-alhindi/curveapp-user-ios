@@ -1,0 +1,99 @@
+
+/* Class = "UILabel"; text = "1 Month"; ObjectID = "1TU-N4-8iX"; */
+"1TU-N4-8iX.text" = "1 Month";
+
+/* Class = "UILabel"; text = "Gender"; ObjectID = "2XY-dD-ASx"; */
+"2XY-dD-ASx.text" = "Gender";
+
+/* Class = "UILabel"; text = "The Elight Fitness Club"; ObjectID = "3s0-zw-00S"; */
+"3s0-zw-00S.text" = "The Elight Fitness Club";
+
+/* Class = "UITextField"; placeholder = "DD/MM/YYYY"; ObjectID = "4kL-xD-GDc"; */
+"4kL-xD-GDc.placeholder" = "DD/MM/YYYY";
+
+/* Class = "UILabel"; text = "Taping On Star Rate The Gym Service"; ObjectID = "5RZ-WI-ONY"; */
+"5RZ-WI-ONY.text" = "Taping On Star Rate The Gym Service";
+
+/* Class = "UILabel"; text = "Top Rated Gym Near You"; ObjectID = "64R-IX-YUF"; */
+"64R-IX-YUF.text" = "Top Rated Gym Near You";
+
+/* Class = "UILabel"; text = "Gym Package"; ObjectID = "6ed-0d-h4z"; */
+"6ed-0d-h4z.text" = "Gym Package";
+
+/* Class = "UILabel"; text = "Women"; ObjectID = "6wr-wZ-mVu"; */
+"6wr-wZ-mVu.text" = "Women";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "7OM-fJ-KFJ"; */
+"7OM-fJ-KFJ.text" = "KD 370";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy"; ObjectID = "7c1-na-9IH"; */
+"7c1-na-9IH.text" = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy";
+
+/* Class = "UILabel"; text = "Rate Order"; ObjectID = "96n-aP-xUj"; */
+"96n-aP-xUj.text" = "Rate Order";
+
+/* Class = "UILabel"; text = "4.0"; ObjectID = "Bxw-B6-TY6"; */
+"Bxw-B6-TY6.text" = "4.0";
+
+/* Class = "UILabel"; text = "Write A Review"; ObjectID = "CPA-n2-X80"; */
+"CPA-n2-X80.text" = "Write A Review";
+
+/* Class = "UILabel"; text = "Gold Package"; ObjectID = "GVW-KA-cKV"; */
+"GVW-KA-cKV.text" = "Gold Package";
+
+/* Class = "UILabel"; text = "Total Amount"; ObjectID = "L5d-Nu-AAm"; */
+"L5d-Nu-AAm.text" = "Total Amount";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "MOz-8x-S9X"; */
+"MOz-8x-S9X.text" = "KD 370";
+
+/* Class = "UITextField"; placeholder = "Search Gym"; ObjectID = "NhN-lF-ET3"; */
+"NhN-lF-ET3.placeholder" = "Search Gym";
+
+/* Class = "UILabel"; text = "KD 1000"; ObjectID = "TAJ-V2-KOB"; */
+"TAJ-V2-KOB.text" = "KD 1000";
+
+/* Class = "UILabel"; text = "Amuse Cafe"; ObjectID = "VDQ-a3-2aN"; */
+"VDQ-a3-2aN.text" = "Amuse Cafe";
+
+/* Class = "UILabel"; text = "10k+ Ratings"; ObjectID = "VIK-0N-b7f"; */
+"VIK-0N-b7f.text" = "10k+ Ratings";
+
+/* Class = "UILabel"; text = "Price"; ObjectID = "ZK0-TU-aZQ"; */
+"ZK0-TU-aZQ.text" = "Price";
+
+/* Class = "UILabel"; text = "Detail"; ObjectID = "f9e-Vs-AwF"; */
+"f9e-Vs-AwF.text" = "Detail";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "gjk-C7-Frn"; */
+"gjk-C7-Frn.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = "50% OFF"; ObjectID = "ix4-gp-QYv"; */
+"ix4-gp-QYv.text" = "50% OFF";
+
+/* Class = "UILabel"; text = "Rating"; ObjectID = "m6s-4j-Dqw"; */
+"m6s-4j-Dqw.text" = "Rating";
+
+/* Class = "UIButton"; normalTitle = "Checkout"; ObjectID = "rey-D9-oFI"; */
+"rey-D9-oFI.normalTitle" = "Checkout";
+
+/* Class = "UILabel"; text = "Gym Rating"; ObjectID = "rz1-Uw-Lef"; */
+"rz1-Uw-Lef.text" = "Gym Rating";
+
+/* Class = "UILabel"; text = "Select Start Date"; ObjectID = "s0u-hw-HaV"; */
+"s0u-hw-HaV.text" = "Select Start Date";
+
+/* Class = "UILabel"; text = "Cart"; ObjectID = "sOw-oH-8TM"; */
+"sOw-oH-8TM.text" = "Cart";
+
+/* Class = "UILabel"; text = "Indirapuram  |  2.0"; ObjectID = "tah-s0-8kx"; */
+"tah-s0-8kx.text" = "Indirapuram  |  2.0";
+
+/* Class = "UILabel"; text = "4.3"; ObjectID = "udI-Xj-7cU"; */
+"udI-Xj-7cU.text" = "4.3";
+
+/* Class = "UILabel"; text = "Indirapuram  |  2.0"; ObjectID = "yDx-zM-o7K"; */
+"yDx-zM-o7K.text" = "Indirapuram  |  2.0";
+
+/* Class = "UIButton"; normalTitle = "View Cart"; ObjectID = "zkw-PJ-L63"; */
+"zkw-PJ-L63.normalTitle" = "View Cart";

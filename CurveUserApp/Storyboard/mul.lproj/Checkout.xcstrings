@@ -1,0 +1,2406 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "00A-co-4Sp.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Track\"; ObjectID = \"00A-co-4Sp\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Track"
+          }
+        }
+      }
+    },
+    "0Kf-cH-fc1.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Type\"; ObjectID = \"0Kf-cH-fc1\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Type"
+          }
+        }
+      }
+    },
+    "0Se-0B-ktS.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 400\"; ObjectID = \"0Se-0B-ktS\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 400"
+          }
+        }
+      }
+    },
+    "0Wc-dk-T3B.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Apply\"; ObjectID = \"0Wc-dk-T3B\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apply"
+          }
+        }
+      }
+    },
+    "01B-PZ-mcI.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Save Address\"; ObjectID = \"01B-PZ-mcI\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Save Address"
+          }
+        }
+      }
+    },
+    "1Dv-cu-cw1.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Track\"; ObjectID = \"1Dv-cu-cw1\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Track"
+          }
+        }
+      }
+    },
+    "2BB-1M-juK.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Silver Spoons\"; ObjectID = \"2BB-1M-juK\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Silver Spoons"
+          }
+        }
+      }
+    },
+    "2eu-N6-mbr.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"WELCOME20\"; ObjectID = \"2eu-N6-mbr\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "WELCOME20"
+          }
+        }
+      }
+    },
+    "2He-uc-2XO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Home |  Sarfabad XYZ street, Noida\"; ObjectID = \"2He-uc-2XO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Home |  Sarfabad XYZ street, Noida"
+          }
+        }
+      }
+    },
+    "3oR-GY-9d3.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"X 1\"; ObjectID = \"3oR-GY-9d3\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "X 1"
+          }
+        }
+      }
+    },
+    "3Pq-Hu-kXt.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Rate Order\"; ObjectID = \"3Pq-Hu-kXt\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rate Order"
+          }
+        }
+      }
+    },
+    "4Ae-oj-3OU.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Schedule\"; ObjectID = \"4Ae-oj-3OU\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Schedule"
+          }
+        }
+      }
+    },
+    "4eI-u0-Eum.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"- KD 0\"; ObjectID = \"4eI-u0-Eum\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "- KD 0"
+          }
+        }
+      }
+    },
+    "4q2-Yn-eFZ.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Payment Method\"; ObjectID = \"4q2-Yn-eFZ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Payment Method"
+          }
+        }
+      }
+    },
+    "5U5-72-ong.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Checkout\"; ObjectID = \"5U5-72-ong\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Checkout"
+          }
+        }
+      }
+    },
+    "6i1-sD-ASC.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Write A Review Restaurant and Food\"; ObjectID = \"6i1-sD-ASC\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Write A Review Restaurant and Food"
+          }
+        }
+      }
+    },
+    "6NZ-lC-N0L.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"C-142, C Block, Noida, Sec-62 C-142, C Block, Noida, Sec-62\"; ObjectID = \"6NZ-lC-N0L\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "C-142, C Block, Noida, Sec-62 C-142, C Block, Noida, Sec-62"
+          }
+        }
+      }
+    },
+    "7kW-Gz-lCW.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Enter Your Label\"; ObjectID = \"7kW-Gz-lCW\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Enter Your Label"
+          }
+        }
+      }
+    },
+    "7sF-vu-nNA.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Delivering By\"; ObjectID = \"7sF-vu-nNA\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Delivering By"
+          }
+        }
+      }
+    },
+    "8eI-oL-pBJ.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"How was your experience with delivery person\"; ObjectID = \"8eI-oL-pBJ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "How was your experience with delivery person"
+          }
+        }
+      }
+    },
+    "8vP-p6-BlX.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item 1\"; ObjectID = \"8vP-p6-BlX\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item 1"
+          }
+        }
+      }
+    },
+    "8YY-JE-Piy.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Completed\"; ObjectID = \"8YY-JE-Piy\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Completed"
+          }
+        }
+      }
+    },
+    "9di-HQ-EOQ.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Lorem Ipsum is simply dummy text of the printing.\"; ObjectID = \"9di-HQ-EOQ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Lorem Ipsum is simply dummy text of the printing."
+          }
+        }
+      }
+    },
+    "9oH-fd-xcr.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Landmark & Area Name\"; ObjectID = \"9oH-fd-xcr\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Landmark & Area Name"
+          }
+        }
+      }
+    },
+    "9X5-jq-riT.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"N/A\"; ObjectID = \"9X5-jq-riT\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "N/A"
+          }
+        }
+      }
+    },
+    "38P-6b-QLN.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Amount to Pay\"; ObjectID = \"38P-6b-QLN\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Amount to Pay"
+          }
+        }
+      }
+    },
+    "51d-Vm-jtb.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"24 feb 2024 I 10 PM\"; ObjectID = \"51d-Vm-jtb\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "24 feb 2024 I 10 PM"
+          }
+        }
+      }
+    },
+    "60j-Pq-UK5.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Select a time\"; ObjectID = \"60j-Pq-UK5\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Select a time"
+          }
+        }
+      }
+    },
+    "aCD-pj-dBz.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 400\"; ObjectID = \"aCD-pj-dBz\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 400"
+          }
+        }
+      }
+    },
+    "aCV-4C-iIU.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Use this Card\"; ObjectID = \"aCV-4C-iIU\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use this Card"
+          }
+        }
+      }
+    },
+    "ADW-3l-Nx3.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"How was your experience with delivery person\"; ObjectID = \"ADW-3l-Nx3\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "How was your experience with delivery person"
+          }
+        }
+      }
+    },
+    "AWd-1u-q3J.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Rate given by you\"; ObjectID = \"AWd-1u-q3J\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rate given by you"
+          }
+        }
+      }
+    },
+    "B02-oq-l6R.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Detail\"; ObjectID = \"B02-oq-l6R\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Detail"
+          }
+        }
+      }
+    },
+    "b7b-IA-o08.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"1\"; ObjectID = \"b7b-IA-o08\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "1"
+          }
+        }
+      }
+    },
+    "BdI-NW-1Lu.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Matar Panner\"; ObjectID = \"BdI-NW-1Lu\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Matar Panner"
+          }
+        }
+      }
+    },
+    "bGI-HH-Fjy.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Write A Review for Driver\"; ObjectID = \"bGI-HH-Fjy\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Write A Review for Driver"
+          }
+        }
+      }
+    },
+    "bl9-cy-dX2.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"24 Feb 2024, 10 AM\"; ObjectID = \"bl9-cy-dX2\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "24 Feb 2024, 10 AM"
+          }
+        }
+      }
+    },
+    "bLM-wE-TZa.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Write A Review for Driver\"; ObjectID = \"bLM-wE-TZa\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Write A Review for Driver"
+          }
+        }
+      }
+    },
+    "BRR-4w-DVv.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item 1\"; ObjectID = \"BRR-4w-DVv\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item 1"
+          }
+        }
+      }
+    },
+    "BRs-G5-Tix.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"m\"; ObjectID = \"BRs-G5-Tix\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "m"
+          }
+        }
+      }
+    },
+    "bwW-D5-vgU.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"How was your experience with delivery person\"; ObjectID = \"bwW-D5-vgU\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "How was your experience with delivery person"
+          }
+        }
+      }
+    },
+    "bXQ-Cr-dco.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"- KD 40\"; ObjectID = \"bXQ-Cr-dco\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "- KD 40"
+          }
+        }
+      }
+    },
+    "bzh-RU-uFu.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"No Promocode Available!\"; ObjectID = \"bzh-RU-uFu\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "No Promocode Available!"
+          }
+        }
+      }
+    },
+    "BZv-yL-Anh.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Submit\"; ObjectID = \"BZv-yL-Anh\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Submit"
+          }
+        }
+      }
+    },
+    "c2B-Um-UYw.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivered on\"; ObjectID = \"c2B-Um-UYw\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivered on"
+          }
+        }
+      }
+    },
+    "Cd0-JZ-N6t.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"No Address Found!\"; ObjectID = \"Cd0-JZ-N6t\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "No Address Found!"
+          }
+        }
+      }
+    },
+    "Cf4-MU-wkc.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"4.5\"; ObjectID = \"Cf4-MU-wkc\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "4.5"
+          }
+        }
+      }
+    },
+    "CNt-5t-Kk5.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"CVV\"; ObjectID = \"CNt-5t-Kk5\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CVV"
+          }
+        }
+      }
+    },
+    "cu5-Gh-7b2.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Select Payment Method\"; ObjectID = \"cu5-Gh-7b2\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Select Payment Method"
+          }
+        }
+      }
+    },
+    "CxT-Sl-ZVM.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Lorem ipsum dolor sit amet, consetetur sadip elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.\"; ObjectID = \"CxT-Sl-ZVM\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Lorem ipsum dolor sit amet, consetetur sadip elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."
+          }
+        }
+      }
+    },
+    "dgG-O6-JXC.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"30-40 mins\"; ObjectID = \"dgG-O6-JXC\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "30-40 mins"
+          }
+        }
+      }
+    },
+    "dgO-Dr-jem.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Restaurant Rating\"; ObjectID = \"dgO-Dr-jem\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Restaurant Rating"
+          }
+        }
+      }
+    },
+    "Dlh-qV-bSA.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Silver Spoons\"; ObjectID = \"Dlh-qV-bSA\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Silver Spoons"
+          }
+        }
+      }
+    },
+    "DOD-Nd-Wsz.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Filter by\"; ObjectID = \"DOD-Nd-Wsz\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Filter by"
+          }
+        }
+      }
+    },
+    "dRC-G7-m5A.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Promocode Applied\"; ObjectID = \"dRC-G7-m5A\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Promocode Applied"
+          }
+        }
+      }
+    },
+    "e0k-yh-2Ni.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Rate given by you\"; ObjectID = \"e0k-yh-2Ni\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rate given by you"
+          }
+        }
+      }
+    },
+    "e0s-j9-YV1.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"20 - 30 min\"; ObjectID = \"e0s-j9-YV1\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "20 - 30 min"
+          }
+        }
+      }
+    },
+    "eeF-bN-nec.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Detail\"; ObjectID = \"eeF-bN-nec\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Detail"
+          }
+        }
+      }
+    },
+    "EOQ-ur-kbO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Schedule\"; ObjectID = \"EOQ-ur-kbO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Schedule"
+          }
+        }
+      }
+    },
+    "f4x-wW-BTs.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Are you sure you want to cancel the order?\"; ObjectID = \"f4x-wW-BTs\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Are you sure you want to cancel the order?"
+          }
+        }
+      }
+    },
+    "faj-1O-ZUD.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Add Card\"; ObjectID = \"faj-1O-ZUD\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Add Card"
+          }
+        }
+      }
+    },
+    "faK-ii-EeM.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Amount to Pay\"; ObjectID = \"faK-ii-EeM\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Amount to Pay"
+          }
+        }
+      }
+    },
+    "fDL-a7-Z2M.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Bill Details\"; ObjectID = \"fDL-a7-Z2M\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bill Details"
+          }
+        }
+      }
+    },
+    "FW5-ic-KGG.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Delivering By\"; ObjectID = \"FW5-ic-KGG\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Delivering By"
+          }
+        }
+      }
+    },
+    "FZD-xb-zLF.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Apply Promocode\"; ObjectID = \"FZD-xb-zLF\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apply Promocode"
+          }
+        }
+      }
+    },
+    "G6x-8t-XtG.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"C-142, C Block, Noida, Sec-62\"; ObjectID = \"G6x-8t-XtG\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "C-142, C Block, Noida, Sec-62"
+          }
+        }
+      }
+    },
+    "gC4-kH-xxn.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Continue\"; ObjectID = \"gC4-kH-xxn\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "GE8-j9-gBW.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Discount\"; ObjectID = \"GE8-j9-gBW\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Discount"
+          }
+        }
+      }
+    },
+    "gFP-pf-bcF.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Arriving in: 5 min\"; ObjectID = \"gFP-pf-bcF\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Arriving in: 5 min"
+          }
+        }
+      }
+    },
+    "GgB-P5-1CL.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Loyality Point Applied\"; ObjectID = \"GgB-P5-1CL\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loyality Point Applied"
+          }
+        }
+      }
+    },
+    "gmt-R9-cxS.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"24 feb 2024 I 10 PM\"; ObjectID = \"gmt-R9-cxS\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "24 feb 2024 I 10 PM"
+          }
+        }
+      }
+    },
+    "gpC-cK-t17.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Rate Order\"; ObjectID = \"gpC-cK-t17\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rate Order"
+          }
+        }
+      }
+    },
+    "H4X-l2-XQf.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Discount\"; ObjectID = \"H4X-l2-XQf\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Discount"
+          }
+        }
+      }
+    },
+    "haa-LL-MCO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Restaurant Rating\"; ObjectID = \"haa-LL-MCO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Restaurant Rating"
+          }
+        }
+      }
+    },
+    "hH3-bN-r82.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Reason 1\"; ObjectID = \"hH3-bN-r82\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Reason 1"
+          }
+        }
+      }
+    },
+    "Hj2-5e-Sng.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Home\"; ObjectID = \"Hj2-5e-Sng\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Home"
+          }
+        }
+      }
+    },
+    "HQb-Zh-83u.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivery Fee\"; ObjectID = \"HQb-Zh-83u\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivery Fee"
+          }
+        }
+      }
+    },
+    "hsn-e7-RKi.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Alauddin Khalji\"; ObjectID = \"hsn-e7-RKi\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Alauddin Khalji"
+          }
+        }
+      }
+    },
+    "hsX-pU-iMO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Restaurant Rating\"; ObjectID = \"hsX-pU-iMO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Restaurant Rating"
+          }
+        }
+      }
+    },
+    "I81-eW-uzo.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Standard\"; ObjectID = \"I81-eW-uzo\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Standard"
+          }
+        }
+      }
+    },
+    "igk-pZ-Jz3.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivery Fee\"; ObjectID = \"igk-pZ-Jz3\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivery Fee"
+          }
+        }
+      }
+    },
+    "IZc-RP-TU0.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Scheduled\"; ObjectID = \"IZc-RP-TU0\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled"
+          }
+        }
+      }
+    },
+    "J4c-tR-5ID.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 400\"; ObjectID = \"J4c-tR-5ID\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 400"
+          }
+        }
+      }
+    },
+    "JHT-kA-S7B.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Select Address\"; ObjectID = \"JHT-kA-S7B\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Select Address"
+          }
+        }
+      }
+    },
+    "jk6-te-UWW.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Paid Amount\"; ObjectID = \"jk6-te-UWW\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Paid Amount"
+          }
+        }
+      }
+    },
+    "JLt-zx-IXF.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"House No. & Floor\"; ObjectID = \"JLt-zx-IXF\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "House No. & Floor"
+          }
+        }
+      }
+    },
+    "JSg-Zc-Azk.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Card Holder Name\"; ObjectID = \"JSg-Zc-Azk\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Card Holder Name"
+          }
+        }
+      }
+    },
+    "JvM-Dm-MKz.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Loyalty Points (232)\"; ObjectID = \"JvM-Dm-MKz\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loyalty Points (232)"
+          }
+        }
+      }
+    },
+    "JZQ-P6-OdU.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"9:21 AM\"; ObjectID = \"JZQ-P6-OdU\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "9:21 AM"
+          }
+        }
+      }
+    },
+    "KE8-0Y-gyu.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item Total\"; ObjectID = \"KE8-0Y-gyu\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item Total"
+          }
+        }
+      }
+    },
+    "kH8-4I-iSC.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"- KD 40\"; ObjectID = \"kH8-4I-iSC\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "- KD 40"
+          }
+        }
+      }
+    },
+    "kOf-nb-65C.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item 1\"; ObjectID = \"kOf-nb-65C\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item 1"
+          }
+        }
+      }
+    },
+    "kwQ-pN-1c3.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Enter Card Details\"; ObjectID = \"kwQ-pN-1c3\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Enter Card Details"
+          }
+        }
+      }
+    },
+    "KZe-47-VL9.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Items\"; ObjectID = \"KZe-47-VL9\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Items"
+          }
+        }
+      }
+    },
+    "l82-Pd-fy2.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Alauddin Khalji\"; ObjectID = \"l82-Pd-fy2\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Alauddin Khalji"
+          }
+        }
+      }
+    },
+    "Ld7-Tk-yF0.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"InActive\"; ObjectID = \"Ld7-Tk-yF0\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "InActive"
+          }
+        }
+      }
+    },
+    "LEe-8L-vJX.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Building & Block No.\"; ObjectID = \"LEe-8L-vJX\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Building & Block No."
+          }
+        }
+      }
+    },
+    "LQs-PU-9Qh.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Cancelled\"; ObjectID = \"LQs-PU-9Qh\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Cancelled"
+          }
+        }
+      }
+    },
+    "LzW-H9-LoL.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Card\"; ObjectID = \"LzW-H9-LoL\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Card"
+          }
+        }
+      }
+    },
+    "m2b-5K-nDq.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Apple Pay\"; ObjectID = \"m2b-5K-nDq\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apple Pay"
+          }
+        }
+      }
+    },
+    "Ms1-fj-kvl.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Apply\"; ObjectID = \"Ms1-fj-kvl\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apply"
+          }
+        }
+      }
+    },
+    "MUa-YR-ojR.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Bill Details\"; ObjectID = \"MUa-YR-ojR\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bill Details"
+          }
+        }
+      }
+    },
+    "mUq-W5-jCQ.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Submit\"; ObjectID = \"mUq-W5-jCQ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Submit"
+          }
+        }
+      }
+    },
+    "MVv-eg-oLn.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Your Ratings\"; ObjectID = \"MVv-eg-oLn\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your Ratings"
+          }
+        }
+      }
+    },
+    "N7w-Ei-Y7C.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Restaurant Rating\"; ObjectID = \"N7w-Ei-Y7C\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Restaurant Rating"
+          }
+        }
+      }
+    },
+    "n9k-4f-r9c.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"On-Going\"; ObjectID = \"n9k-4f-r9c\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "On-Going"
+          }
+        }
+      }
+    },
+    "na7-G3-dNx.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Save Addresses\"; ObjectID = \"na7-G3-dNx\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Save Addresses"
+          }
+        }
+      }
+    },
+    "nF8-Ia-3oa.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Food Item Rating\"; ObjectID = \"nF8-Ia-3oa\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Food Item Rating"
+          }
+        }
+      }
+    },
+    "NgZ-5q-19Z.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Food Item Rating\"; ObjectID = \"NgZ-5q-19Z\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Food Item Rating"
+          }
+        }
+      }
+    },
+    "nHO-Im-WBv.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"How was your experience with delivery person\"; ObjectID = \"nHO-Im-WBv\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "How was your experience with delivery person"
+          }
+        }
+      }
+    },
+    "Ni4-H4-Lcr.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Discount\"; ObjectID = \"Ni4-H4-Lcr\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Discount"
+          }
+        }
+      }
+    },
+    "NPi-T8-Kfc.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Food Item Rating\"; ObjectID = \"NPi-T8-Kfc\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Food Item Rating"
+          }
+        }
+      }
+    },
+    "ny8-hV-oWU.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"- KD 40\"; ObjectID = \"ny8-hV-oWU\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "- KD 40"
+          }
+        }
+      }
+    },
+    "obK-fl-HyQ.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"C-142, C Block, Sec-62\"; ObjectID = \"obK-fl-HyQ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "C-142, C Block, Sec-62"
+          }
+        }
+      }
+    },
+    "OCI-m1-fci.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 400\"; ObjectID = \"OCI-m1-fci\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 400"
+          }
+        }
+      }
+    },
+    "p5i-hq-b27.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 200\"; ObjectID = \"p5i-hq-b27\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 200"
+          }
+        }
+      }
+    },
+    "p49-CC-MTh.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Select Time\"; ObjectID = \"p49-CC-MTh\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Select Time"
+          }
+        }
+      }
+    },
+    "PfC-DM-Pud.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item 1\"; ObjectID = \"PfC-DM-Pud\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item 1"
+          }
+        }
+      }
+    },
+    "pMS-eC-Y02.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Arriving in: 5 min\"; ObjectID = \"pMS-eC-Y02\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Arriving in: 5 min"
+          }
+        }
+      }
+    },
+    "pNq-LL-mKE.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"You save extra 1 KD\"; ObjectID = \"pNq-LL-mKE\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "You save extra 1 KD"
+          }
+        }
+      }
+    },
+    "Poh-E5-VFs.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Rate Order\"; ObjectID = \"Poh-E5-VFs\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rate Order"
+          }
+        }
+      }
+    },
+    "PPU-V0-Wul.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order scheduled\"; ObjectID = \"PPU-V0-Wul\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order scheduled"
+          }
+        }
+      }
+    },
+    "Q2e-FS-nov.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Lorem Ipsum is simply dummy text of the printing.\"; ObjectID = \"Q2e-FS-nov\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Lorem Ipsum is simply dummy text of the printing."
+          }
+        }
+      }
+    },
+    "QFW-Go-LOs.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Arriving in: 5 min\"; ObjectID = \"QFW-Go-LOs\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Arriving in: 5 min"
+          }
+        }
+      }
+    },
+    "QKS-AV-MU2.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Remove\"; ObjectID = \"QKS-AV-MU2\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Remove"
+          }
+        }
+      }
+    },
+    "qOA-34-aeH.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"60% OFF\"; ObjectID = \"qOA-34-aeH\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "60% OFF"
+          }
+        }
+      }
+    },
+    "QSW-gB-7hS.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivery Rating\"; ObjectID = \"QSW-gB-7hS\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivery Rating"
+          }
+        }
+      }
+    },
+    "quK-4S-0TS.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Add New Address\"; ObjectID = \"quK-4S-0TS\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Add New Address"
+          }
+        }
+      }
+    },
+    "r5G-VD-ibh.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Apply Promocode\"; ObjectID = \"r5G-VD-ibh\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apply Promocode"
+          }
+        }
+      }
+    },
+    "rac-ml-zd2.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Silver Spoons |  Sarfabad XYZ street, Noida\"; ObjectID = \"rac-ml-zd2\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Silver Spoons |  Sarfabad XYZ street, Noida"
+          }
+        }
+      }
+    },
+    "RpZ-Sx-G43.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"24 Feb 2024, 10 AM\"; ObjectID = \"RpZ-Sx-G43\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "24 Feb 2024, 10 AM"
+          }
+        }
+      }
+    },
+    "s3a-rh-h5n.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Save Card for Future\"; ObjectID = \"s3a-rh-h5n\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Save Card for Future"
+          }
+        }
+      }
+    },
+    "s5h-fE-cLO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 370\"; ObjectID = \"s5h-fE-cLO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 370"
+          }
+        }
+      }
+    },
+    "s39-7n-yPc.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Write A Review Restaurant and Food\"; ObjectID = \"s39-7n-yPc\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Write A Review Restaurant and Food"
+          }
+        }
+      }
+    },
+    "Sbo-e9-bpO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Total Amount\"; ObjectID = \"Sbo-e9-bpO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Total Amount"
+          }
+        }
+      }
+    },
+    "ss5-Ga-d5o.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Home\"; ObjectID = \"ss5-Ga-d5o\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Home"
+          }
+        }
+      }
+    },
+    "st3-mj-j8e.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Promocode\"; ObjectID = \"st3-mj-j8e\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Promocode"
+          }
+        }
+      }
+    },
+    "Swq-Ex-CWm.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivery Fee\"; ObjectID = \"Swq-Ex-CWm\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivery Fee"
+          }
+        }
+      }
+    },
+    "SZm-rq-unP.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 200\"; ObjectID = \"SZm-rq-unP\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 200"
+          }
+        }
+      }
+    },
+    "TBb-5j-hKP.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 400\"; ObjectID = \"TBb-5j-hKP\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 400"
+          }
+        }
+      }
+    },
+    "tdY-bV-pog.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Pay\"; ObjectID = \"tdY-bV-pog\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Pay"
+          }
+        }
+      }
+    },
+    "tGX-HX-9EO.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"9:21 AM\"; ObjectID = \"tGX-HX-9EO\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "9:21 AM"
+          }
+        }
+      }
+    },
+    "tH5-sI-99E.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Schedule Order\"; ObjectID = \"tH5-sI-99E\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Schedule Order"
+          }
+        }
+      }
+    },
+    "TIl-Ki-3py.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Loyality Point Applied\"; ObjectID = \"TIl-Ki-3py\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loyality Point Applied"
+          }
+        }
+      }
+    },
+    "TIz-fh-2iF.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Card Number\"; ObjectID = \"TIz-fh-2iF\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Card Number"
+          }
+        }
+      }
+    },
+    "Tjl-Cj-knB.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"- KD 0\"; ObjectID = \"Tjl-Cj-knB\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "- KD 0"
+          }
+        }
+      }
+    },
+    "tK7-XJ-WdR.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Items\"; ObjectID = \"tK7-XJ-WdR\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Items"
+          }
+        }
+      }
+    },
+    "tnu-BF-bMr.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Submit\"; ObjectID = \"tnu-BF-bMr\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Submit"
+          }
+        }
+      }
+    },
+    "To5-7u-7Uz.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"N/A\"; ObjectID = \"To5-7u-7Uz\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "N/A"
+          }
+        }
+      }
+    },
+    "Tuo-5U-AWt.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"WLCM10\"; ObjectID = \"Tuo-5U-AWt\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "WLCM10"
+          }
+        }
+      }
+    },
+    "tvU-au-gK4.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Track Order\"; ObjectID = \"tvU-au-gK4\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Track Order"
+          }
+        }
+      }
+    },
+    "TWt-fq-l1Y.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KD 400\"; ObjectID = \"TWt-fq-l1Y\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KD 400"
+          }
+        }
+      }
+    },
+    "u8b-0z-Cz8.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"No\"; ObjectID = \"u8b-0z-Cz8\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "No"
+          }
+        }
+      }
+    },
+    "U99-ll-Ejf.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"1\"; ObjectID = \"U99-ll-Ejf\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "1"
+          }
+        }
+      }
+    },
+    "uBX-pd-iaN.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Home |  Sarfabad XYZ street, Noida\"; ObjectID = \"uBX-pd-iaN\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Home |  Sarfabad XYZ street, Noida"
+          }
+        }
+      }
+    },
+    "UcQ-G5-w7W.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Change\"; ObjectID = \"UcQ-G5-w7W\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Change"
+          }
+        }
+      }
+    },
+    "uNH-dr-GCS.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivery Time\"; ObjectID = \"uNH-dr-GCS\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivery Time"
+          }
+        }
+      }
+    },
+    "uNR-B5-HEg.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"KWD 160\"; ObjectID = \"uNR-B5-HEg\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "KWD 160"
+          }
+        }
+      }
+    },
+    "uQr-aX-Qdh.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Other\"; ObjectID = \"uQr-aX-Qdh\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Other"
+          }
+        }
+      }
+    },
+    "UrI-Eu-fNx.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Silver Spoons |  Sarfabad XYZ street, Noida\"; ObjectID = \"UrI-Eu-fNx\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Silver Spoons |  Sarfabad XYZ street, Noida"
+          }
+        }
+      }
+    },
+    "uYu-mI-mwR.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Yes\"; ObjectID = \"uYu-mI-mwR\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Yes"
+          }
+        }
+      }
+    },
+    "VAb-uO-vKb.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"h\"; ObjectID = \"VAb-uO-vKb\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "h"
+          }
+        }
+      }
+    },
+    "VfI-RE-j3B.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Apply\"; ObjectID = \"VfI-RE-j3B\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apply"
+          }
+        }
+      }
+    },
+    "vk3-zl-wt0.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Enter Promocode\"; ObjectID = \"vk3-zl-wt0\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Enter Promocode"
+          }
+        }
+      }
+    },
+    "vUf-Rj-v7I.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Bill Details\"; ObjectID = \"vUf-Rj-v7I\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bill Details"
+          }
+        }
+      }
+    },
+    "VwI-7G-wYe.text" : {
+      "comment" : "Class = \"UILabel\"; text = \":\"; ObjectID = \"VwI-7G-wYe\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : ":"
+          }
+        }
+      }
+    },
+    "VXi-56-f35.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Noida\"; ObjectID = \"VXi-56-f35\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Noida"
+          }
+        }
+      }
+    },
+    "VzK-X4-LJK.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Chat\"; ObjectID = \"VzK-X4-LJK\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chat"
+          }
+        }
+      }
+    },
+    "Wdg-RN-yye.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Alauddin Khalji\"; ObjectID = \"Wdg-RN-yye\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Alauddin Khalji"
+          }
+        }
+      }
+    },
+    "WIK-7l-iV7.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"4.5\"; ObjectID = \"WIK-7l-iV7\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "4.5"
+          }
+        }
+      }
+    },
+    "Wk4-sV-UG4.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order Delivering By\"; ObjectID = \"Wk4-sV-UG4\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order Delivering By"
+          }
+        }
+      }
+    },
+    "WMe-u0-SNh.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Cancelled\"; ObjectID = \"WMe-u0-SNh\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Cancelled"
+          }
+        }
+      }
+    },
+    "wnX-JK-5oW.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivered on\"; ObjectID = \"wnX-JK-5oW\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivered on"
+          }
+        }
+      }
+    },
+    "Woo-1Q-cfZ.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Cancel Reason\"; ObjectID = \"Woo-1Q-cfZ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Cancel Reason"
+          }
+        }
+      }
+    },
+    "wSz-8U-MZE.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Food Item Rating\"; ObjectID = \"wSz-8U-MZE\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Food Item Rating"
+          }
+        }
+      }
+    },
+    "WUt-l4-9Fg.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Order scheduled\"; ObjectID = \"WUt-l4-9Fg\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Order scheduled"
+          }
+        }
+      }
+    },
+    "wyW-m2-tqP.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Completed\"; ObjectID = \"wyW-m2-tqP\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Completed"
+          }
+        }
+      }
+    },
+    "xdS-iz-xfc.title" : {
+      "comment" : "Class = \"UIViewController\"; title = \"ChatVC\"; ObjectID = \"xdS-iz-xfc\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "ChatVC"
+          }
+        }
+      }
+    },
+    "xQM-9S-Mne.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Work\"; ObjectID = \"xQM-9S-Mne\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Work"
+          }
+        }
+      }
+    },
+    "xRT-f6-jT8.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Your Ratings\"; ObjectID = \"xRT-f6-jT8\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Your Ratings"
+          }
+        }
+      }
+    },
+    "xV1-Hx-vjZ.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Change\"; ObjectID = \"xV1-Hx-vjZ\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Change"
+          }
+        }
+      }
+    },
+    "xXB-Dx-X85.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"4.5\"; ObjectID = \"xXB-Dx-X85\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "4.5"
+          }
+        }
+      }
+    },
+    "XzX-Kd-tnc.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"N/A\"; ObjectID = \"XzX-Kd-tnc\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "N/A"
+          }
+        }
+      }
+    },
+    "y5y-Ih-qxi.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Loyality Point Applied\"; ObjectID = \"y5y-Ih-qxi\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loyality Point Applied"
+          }
+        }
+      }
+    },
+    "Y5y-TK-nD9.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Work\"; ObjectID = \"Y5y-TK-nD9\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Work"
+          }
+        }
+      }
+    },
+    "YCY-pP-62H.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item Total\"; ObjectID = \"YCY-pP-62H\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item Total"
+          }
+        }
+      }
+    },
+    "yDj-8M-qej.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"New Address\"; ObjectID = \"yDj-8M-qej\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "New Address"
+          }
+        }
+      }
+    },
+    "YEs-rd-ztA.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Enter Reason\"; ObjectID = \"YEs-rd-ztA\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Enter Reason"
+          }
+        }
+      }
+    },
+    "YLb-ej-9Qd.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Item Total\"; ObjectID = \"YLb-ej-9Qd\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Item Total"
+          }
+        }
+      }
+    },
+    "YLP-aL-K2e.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Valid till: 29 Feb,2024\"; ObjectID = \"YLP-aL-K2e\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Valid till: 29 Feb,2024"
+          }
+        }
+      }
+    },
+    "zaU-xR-IrL.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Select Date\"; ObjectID = \"zaU-xR-IrL\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Select Date"
+          }
+        }
+      }
+    },
+    "zCN-yj-YQ9.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Delivery Rating\"; ObjectID = \"zCN-yj-YQ9\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Delivery Rating"
+          }
+        }
+      }
+    },
+    "zcS-Ib-ayS.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Past\"; ObjectID = \"zcS-Ib-ayS\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Past"
+          }
+        }
+      }
+    },
+    "zKD-rw-dG5.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Apple Pay\"; ObjectID = \"zKD-rw-dG5\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Apple Pay"
+          }
+        }
+      }
+    },
+    "ZKT-kR-Cz1.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Saved Addresses\"; ObjectID = \"ZKT-kR-Cz1\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Saved Addresses"
+          }
+        }
+      }
+    },
+    "ZlO-ih-xLd.placeholder" : {
+      "comment" : "Class = \"UITextField\"; placeholder = \"Exp Date\"; ObjectID = \"ZlO-ih-xLd\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Exp Date"
+          }
+        }
+      }
+    },
+    "ZLz-z4-Wio.normalTitle" : {
+      "comment" : "Class = \"UIButton\"; normalTitle = \"Rate Order\"; ObjectID = \"ZLz-z4-Wio\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rate Order"
+          }
+        }
+      }
+    },
+    "ZPh-Xi-O6l.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Available Coupons\"; ObjectID = \"ZPh-Xi-O6l\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Available Coupons"
+          }
+        }
+      }
+    },
+    "ZQb-oj-8zD.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"Add Address Label\"; ObjectID = \"ZQb-oj-8zD\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Add Address Label"
+          }
+        }
+      }
+    },
+    "Ztz-KS-WeB.text" : {
+      "comment" : "Class = \"UILabel\"; text = \"- KD 0\"; ObjectID = \"Ztz-KS-WeB\";",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "- KD 0"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,168 @@
+
+/* Class = "UIButton"; normalTitle = "Resend OTP"; ObjectID = "4pf-N8-RB3"; */
+"4pf-N8-RB3.normalTitle" = "Resend OTP";
+
+/* Class = "UILabel"; text = "in 90 Secs"; ObjectID = "5TP-35-qY9"; */
+"5TP-35-qY9.text" = "Resend OTP in %d Secs";
+
+/* Class = "UITextField"; placeholder = "Select Gender"; ObjectID = "8ZC-7R-Mqe"; */
+"8ZC-7R-Mqe.placeholder" = "Select Gender";
+
+/* Class = "UITextField"; placeholder = "*"; ObjectID = "9iP-g8-ix9"; */
+"9iP-g8-ix9.placeholder" = "*";
+
+/* Class = "UILabel"; text = "Allow this to continue your seamless experience With "; ObjectID = "9mh-47-2xj"; */
+"9mh-47-2xj.text" = "Allow this to continue your seamless experience With ";
+
+/* Class = "UIButton"; normalTitle = "Continue"; ObjectID = "AMc-Ys-ZTk"; */
+"AMc-Ys-ZTk.normalTitle" = "Continue";
+
+/* Class = "UIButton"; normalTitle = "  Continue with Apple"; ObjectID = "AbY-rG-qDf"; */
+"AbY-rG-qDf.normalTitle" = "  Continue with Apple";
+
+/* Class = "UILabel"; text = "Curve"; ObjectID = "B2l-qQ-0IB"; */
+"B2l-qQ-0IB.text" = "Curve";
+
+/* Class = "UILabel"; text = "Accept Terms & Conditions"; ObjectID = "Bpc-tk-VGV"; */
+"Bpc-tk-VGV.text" = "Accept Terms & Conditions";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod"; ObjectID = "Bt8-uG-wII"; */
+"Bt8-uG-wII.text" = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod";
+
+/* Class = "UILabel"; text = "Height (in cm)"; ObjectID = "Dbt-qZ-ZN8"; */
+"Dbt-qZ-ZN8.text" = "Height (in cm)";
+
+/* Class = "UIButton"; normalTitle = "Allow"; ObjectID = "Dzt-QJ-qB0"; */
+"Dzt-QJ-qB0.normalTitle" = "Allow";
+
+/* Class = "UIButton"; normalTitle = "  Login/Signup with Phone Number"; ObjectID = "EQM-9D-3qj"; */
+"EQM-9D-3qj.normalTitle" = "  Login/Signup with Phone Number";
+
+/* Class = "UILabel"; text = "Or"; ObjectID = "Fnd-ET-a7V"; */
+"Fnd-ET-a7V.text" = "Or";
+
+/* Class = "UITextField"; placeholder = "*"; ObjectID = "G2q-Xi-RzE"; */
+"G2q-Xi-RzE.placeholder" = "*";
+
+/* Class = "UITextField"; placeholder = "Enter Mobile Number"; ObjectID = "HgM-mj-7iO"; */
+"HgM-mj-7iO.placeholder" = "Enter Mobile Number";
+
+/* Class = "UILabel"; text = "Welcome To"; ObjectID = "J6o-06-f2b"; */
+"J6o-06-f2b.text" = "Welcome To";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."; ObjectID = "KM0-iP-qnE"; */
+"KM0-iP-qnE.text" = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+
+/* Class = "UITextField"; placeholder = "Enter Full Name"; ObjectID = "LtL-8e-62X"; */
+"LtL-8e-62X.placeholder" = "Enter Full Name";
+
+/* Class = "UILabel"; text = "Curve !"; ObjectID = "QEz-A7-MJ0"; */
+"QEz-A7-MJ0.text" = "Curve !";
+
+/* Class = "UILabel"; text = "Notification"; ObjectID = "UeH-yG-vOg"; */
+"UeH-yG-vOg.text" = "Notification";
+
+/* Class = "UILabel"; text = "Please select your preferred language."; ObjectID = "XfR-mk-MMD"; */
+"XfR-mk-MMD.text" = "Please select your preferred language.";
+
+/* Class = "UILabel"; text = "Skip"; ObjectID = "Y53-5Q-pOz"; */
+"Y53-5Q-pOz.text" = "Skip";
+
+/* Class = "UITextField"; placeholder = "*"; ObjectID = "Ypq-mD-S4T"; */
+"Ypq-mD-S4T.placeholder" = "*";
+
+/* Class = "UITextField"; placeholder = "*"; ObjectID = "ZLJ-9w-Bpf"; */
+"ZLJ-9w-Bpf.placeholder" = "*";
+
+/* Class = "UILabel"; text = "Curve !"; ObjectID = "a6c-cB-rkn"; */
+"a6c-cB-rkn.text" = "Curve !";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."; ObjectID = "a9u-aQ-5e5"; */
+"a9u-aQ-5e5.text" = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+
+/* Class = "UILabel"; text = "Permission Required"; ObjectID = "aSu-1F-yLb"; */
+"aSu-1F-yLb.text" = "Permission Required";
+
+/* Class = "UIButton"; normalTitle = "  Continue with Google"; ObjectID = "b4e-Ir-ugr"; */
+"b4e-Ir-ugr.normalTitle" = "  Continue with Google";
+
+/* Class = "UILabel"; text = "Login/Signup"; ObjectID = "bQ0-L9-nc8"; */
+"bQ0-L9-nc8.text" = "Login/Signup";
+
+/* Class = "UIButton"; normalTitle = "  Continue with Facebook"; ObjectID = "bQg-tH-UL7"; */
+"bQg-tH-UL7.normalTitle" = "  Continue with Facebook";
+
+/* Class = "UITextField"; placeholder = "Enter Weight"; ObjectID = "beb-YK-FHV"; */
+"beb-YK-FHV.placeholder" = "Enter Weight";
+
+/* Class = "UILabel"; text = "Language Selection"; ObjectID = "c42-fI-w8G"; */
+"c42-fI-w8G.text" = "Language Selection";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "cKZ-8j-9Ra"; */
+"cKZ-8j-9Ra.normalTitle" = "Submit";
+
+/* Class = "UIButton"; normalTitle = "  Login/Signup with Phone Number"; ObjectID = "dYh-8R-iZo"; */
+"dYh-8R-iZo.normalTitle" = "  Login/Signup with Phone Number";
+
+/* Class = "UIButton"; normalTitle = "Skip"; ObjectID = "eDK-E5-tI0"; */
+"eDK-E5-tI0.normalTitle" = "Skip";
+
+/* Class = "UILabel"; text = "Or"; ObjectID = "eSl-s3-U2X"; */
+"eSl-s3-U2X.text" = "Or";
+
+/* Class = "UIButton"; normalTitle = "  Login/Signup with Phone Number"; ObjectID = "feH-Dx-9aF"; */
+"feH-Dx-9aF.normalTitle" = "  Login/Signup with Phone Number";
+
+/* Class = "UILabel"; text = "Complete your Profile"; ObjectID = "fwW-nt-Vwv"; */
+"fwW-nt-Vwv.text" = "Complete your Profile";
+
+/* Class = "UILabel"; text = "6 digit OTP has been sent to your registered Mobile Number."; ObjectID = "hfT-d0-pPI"; */
+"hfT-d0-pPI.text" = "6 digit OTP has been sent to your registered Mobile Number.";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "hma-Vu-L8E"; */
+"hma-Vu-L8E.normalTitle" = "Save";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "hqQ-Fh-S6f"; */
+"hqQ-Fh-S6f.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consectetur adipiscing."; ObjectID = "hxh-rW-TvF"; */
+"hxh-rW-TvF.text" = "Lorem ipsum dolor sit amet, consectetur adipiscing.";
+
+/* Class = "UITextField"; placeholder = "*"; ObjectID = "ktA-uL-5e5"; */
+"ktA-uL-5e5.placeholder" = "*";
+
+/* Class = "UILabel"; text = "English"; ObjectID = "n0w-9I-vat"; */
+"n0w-9I-vat.text" = "English";
+
+/* Class = "UILabel"; text = "Weight (in kg)"; ObjectID = "n6Y-t0-zmu"; */
+"n6Y-t0-zmu.text" = "Weight (in kg)";
+
+/* Class = "UILabel"; text = "OTP Verification"; ObjectID = "nLn-8X-NQx"; */
+"nLn-8X-NQx.text" = "OTP Verification";
+
+/* Class = "UILabel"; text = "Or"; ObjectID = "ooe-Fk-nIg"; */
+"ooe-Fk-nIg.text" = "Or";
+
+/* Class = "UIButton"; normalTitle = "+965"; ObjectID = "oya-ai-XSI"; */
+"oya-ai-XSI.normalTitle" = "+965";
+
+/* Class = "UITextField"; placeholder = "*"; ObjectID = "qo3-Ge-TGl"; */
+"qo3-Ge-TGl.placeholder" = "*";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod"; ObjectID = "uXt-vx-A5u"; */
+"uXt-vx-A5u.text" = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod";
+
+/* Class = "UILabel"; text = "Arabic"; ObjectID = "v6c-Ry-UVJ"; */
+"v6c-Ry-UVJ.text" = "Arabic";
+
+/* Class = "UITextField"; placeholder = "Enter Height"; ObjectID = "vrS-RG-gB1"; */
+"vrS-RG-gB1.placeholder" = "Enter Height";
+
+/* Class = "UILabel"; text = "Location"; ObjectID = "x2h-jP-GCO"; */
+"x2h-jP-GCO.text" = "Location";
+
+/* Class = "UILabel"; text = "Welcome To"; ObjectID = "zD7-Me-gsg"; */
+"zD7-Me-gsg.text" = "Welcome To";
+
+/* Class = "UITextField"; placeholder = "Enter DOB"; ObjectID = "zcD-nI-XXy"; */
+"zcD-nI-XXy.placeholder" = "Enter DOB";

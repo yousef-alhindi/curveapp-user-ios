@@ -1,0 +1,636 @@
+
+/* Class = "UITextField"; placeholder = "DD/MM/YYYY"; ObjectID = "00S-ug-gHw"; */
+"00S-ug-gHw.placeholder" = "DD/MM/YYYY";
+
+/* Class = "UIButton"; normalTitle = "View Cart"; ObjectID = "0a0-sM-Q0o"; */
+"0a0-sM-Q0o.normalTitle" = "View Cart";
+
+/* Class = "UILabel"; text = "My Main goal is to increase my weight in a healthy way."; ObjectID = "0gp-1S-SZy"; */
+"0gp-1S-SZy.text" = "My Main goal is to increase my weight in a healthy way.";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "0lM-tc-d5O"; */
+"0lM-tc-d5O.text" = "Label";
+
+/* Class = "UILabel"; text = "Kcal"; ObjectID = "0lr-dd-TqW"; */
+"0lr-dd-TqW.text" = "Kcal";
+
+/* Class = "UITextField"; placeholder = "First Name"; ObjectID = "1QY-52-2La"; */
+"1QY-52-2La.placeholder" = "First Name";
+
+/* Class = "UILabel"; text = "Promocode"; ObjectID = "1bU-V6-qUf"; */
+"1bU-V6-qUf.text" = "Promocode";
+
+/* Class = "UILabel"; text = "10k+ Ratings"; ObjectID = "1oV-st-GdM"; */
+"1oV-st-GdM.text" = "10k+ Ratings";
+
+/* Class = "UILabel"; text = "KD 1000"; ObjectID = "1vS-Lp-9RJ"; */
+"1vS-Lp-9RJ.text" = "KD 1000";
+
+/* Class = "UILabel"; text = "4.0"; ObjectID = "1zH-mw-pfh"; */
+"1zH-mw-pfh.text" = "4.0";
+
+/* Class = "UILabel"; text = "Remove"; ObjectID = "20g-04-OIU"; */
+"20g-04-OIU.text" = "Remove";
+
+/* Class = "UILabel"; text = "44%"; ObjectID = "2EN-jJ-8wn"; */
+"2EN-jJ-8wn.text" = "44%";
+
+/* Class = "UILabel"; text = "Cart"; ObjectID = "2S3-5R-ArP"; */
+"2S3-5R-ArP.text" = "Cart";
+
+/* Class = "UILabel"; text = "Weekly Diet Package"; ObjectID = "2cG-FN-F25"; */
+"2cG-FN-F25.text" = "Weekly Diet Package";
+
+/* Class = "UILabel"; text = "Step 2/5"; ObjectID = "3oV-40-eli"; */
+"3oV-40-eli.text" = "Step 2/5";
+
+/* Class = "UILabel"; text = "14g"; ObjectID = "3yH-Ec-fw2"; */
+"3yH-Ec-fw2.text" = "14g";
+
+/* Class = "UILabel"; text = "Step 1/5"; ObjectID = "46B-gs-y6O"; */
+"46B-gs-y6O.text" = "Step 1/5";
+
+/* Class = "UILabel"; text = "Enter Details"; ObjectID = "4Di-Lg-yL2"; */
+"4Di-Lg-yL2.text" = "Enter Details";
+
+/* Class = "UILabel"; text = "My Height"; ObjectID = "4gw-p4-OIS"; */
+"4gw-p4-OIS.text" = "My Height";
+
+/* Class = "UILabel"; text = "15"; ObjectID = "4ha-FC-sex"; */
+"4ha-FC-sex.text" = "15";
+
+/* Class = "UILabel"; text = "C-142, C Block, Noida, Sec-62"; ObjectID = "4qS-Gb-gjQ"; */
+"4qS-Gb-gjQ.text" = "C-142, C Block, Noida, Sec-62";
+
+/* Class = "UILabel"; text = "Total Amount"; ObjectID = "5Ir-7C-thS"; */
+"5Ir-7C-thS.text" = "Total Amount";
+
+/* Class = "UILabel"; text = "Tue"; ObjectID = "5Xi-q3-zYk"; */
+"5Xi-q3-zYk.text" = "Tue";
+
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "5bd-jt-iB8"; */
+"5bd-jt-iB8.normalTitle" = "Back";
+
+/* Class = "UILabel"; text = "Detail"; ObjectID = "5lU-Pp-8Jw"; */
+"5lU-Pp-8Jw.text" = "Detail";
+
+/* Class = "UILabel"; text = "- KD 0"; ObjectID = "6Sd-Yp-DHB"; */
+"6Sd-Yp-DHB.text" = "- KD 0";
+
+/* Class = "UILabel"; text = "Lose Weight"; ObjectID = "70m-t3-iE0"; */
+"70m-t3-iE0.text" = "Lose Weight";
+
+/* Class = "UILabel"; text = "Write A Review"; ObjectID = "76Q-jM-dvg"; */
+"76Q-jM-dvg.text" = "Write A Review";
+
+/* Class = "UILabel"; text = "March 2024"; ObjectID = "79Y-Lw-dNP"; */
+"79Y-Lw-dNP.text" = "March 2024";
+
+/* Class = "UILabel"; text = "Male"; ObjectID = "7Ae-Nz-AYc"; */
+"7Ae-Nz-AYc.text" = "Male";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "7HS-CK-er7"; */
+"7HS-CK-er7.normalTitle" = "Apply";
+
+/* Class = "UILabel"; text = "Loyality Point Applied"; ObjectID = "7ME-6v-exp"; */
+"7ME-6v-exp.text" = "Loyality Point Applied";
+
+/* Class = "UILabel"; text = "(61g)"; ObjectID = "7pf-qU-W8X"; */
+"7pf-qU-W8X.text" = "(61g)";
+
+/* Class = "UILabel"; text = "Fat"; ObjectID = "7uC-fo-JSI"; */
+"7uC-fo-JSI.text" = "Fat";
+
+/* Class = "UILabel"; text = "14g"; ObjectID = "7uK-z1-Ion"; */
+"7uK-z1-Ion.text" = "14g";
+
+/* Class = "UILabel"; text = "4.0"; ObjectID = "7vt-oF-T10"; */
+"7vt-oF-T10.text" = "4.0";
+
+/* Class = "UILabel"; text = "Maintain Weight"; ObjectID = "8O1-yR-2M3"; */
+"8O1-yR-2M3.text" = "Maintain Weight";
+
+/* Class = "UILabel"; text = "Sandwich"; ObjectID = "8O8-Rj-ggk"; */
+"8O8-Rj-ggk.text" = "Sandwich";
+
+/* Class = "UILabel"; text = "Admin Packages"; ObjectID = "97m-yI-uNr"; */
+"97m-yI-uNr.text" = "Admin Packages";
+
+/* Class = "UILabel"; text = "Step 3/5"; ObjectID = "9ij-oT-G3u"; */
+"9ij-oT-G3u.text" = "Step 3/5";
+
+/* Class = "UILabel"; text = "Payment"; ObjectID = "ARa-db-z4e"; */
+"ARa-db-z4e.text" = "Payment";
+
+/* Class = "UILabel"; text = "Amuse Cafe"; ObjectID = "Aqh-oV-J7V"; */
+"Aqh-oV-J7V.text" = "Amuse Cafe";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "Azb-xO-N3c"; */
+"Azb-xO-N3c.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "Diet Package"; ObjectID = "BHk-wx-eQF"; */
+"BHk-wx-eQF.text" = "Diet Package";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "BTO-Vd-SJy"; */
+"BTO-Vd-SJy.text" = "KD 370";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "BYm-vq-aJR"; */
+"BYm-vq-aJR.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = "1"; ObjectID = "CMi-BP-23B"; */
+"CMi-BP-23B.text" = "1";
+
+/* Class = "UILabel"; text = "-"; ObjectID = "CaN-A7-DpH"; */
+"CaN-A7-DpH.text" = "-";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consectetur adip.. More"; ObjectID = "Can-PM-DIX"; */
+"Can-PM-DIX.text" = "Lorem ipsum dolor sit amet, consectetur adip.. More";
+
+/* Class = "UILabel"; text = "Calendar"; ObjectID = "Cub-Ks-oKc"; */
+"Cub-Ks-oKc.text" = "Calendar";
+
+/* Class = "UILabel"; text = "on 14th April"; ObjectID = "D8I-iX-Dxi"; */
+"D8I-iX-Dxi.text" = "on 14th April";
+
+/* Class = "UILabel"; text = "My Main goal is to shed the extra weight in a healthy way."; ObjectID = "DPK-wr-E4I"; */
+"DPK-wr-E4I.text" = "My Main goal is to shed the extra weight in a healthy way.";
+
+/* Class = "UILabel"; text = "Bill Details"; ObjectID = "Dp8-Wj-EYe"; */
+"Dp8-Wj-EYe.text" = "Bill Details";
+
+/* Class = "UILabel"; text = "Pause/ Resume"; ObjectID = "FZJ-6h-ruC"; */
+"FZJ-6h-ruC.text" = "Pause/ Resume";
+
+/* Class = "UILabel"; text = "Physical Information"; ObjectID = "G9r-Np-z2E"; */
+"G9r-Np-z2E.text" = "Physical Information";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "Ga6-8x-iGw"; */
+"Ga6-8x-iGw.text" = "KD 370";
+
+/* Class = "UILabel"; text = "Chicken Soup"; ObjectID = "HTZ-nm-gJX"; */
+"HTZ-nm-gJX.text" = "Chicken Soup";
+
+/* Class = "UILabel"; text = "Carbs"; ObjectID = "HXu-fr-hW8"; */
+"HXu-fr-hW8.text" = "Carbs";
+
+/* Class = "UILabel"; text = "Asume Cafe"; ObjectID = "I8H-kn-MXS"; */
+"I8H-kn-MXS.text" = "Asume Cafe";
+
+/* Class = "UILabel"; text = "Chicken Soup"; ObjectID = "Ik7-jB-dpJ"; */
+"Ik7-jB-dpJ.text" = "Chicken Soup";
+
+/* Class = "UILabel"; text = "29%"; ObjectID = "IuM-bC-YYB"; */
+"IuM-bC-YYB.text" = "29%";
+
+/* Class = "UILabel"; text = "Cal/day"; ObjectID = "JBv-bZ-u71"; */
+"JBv-bZ-u71.text" = "Cal/day";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "JaH-HP-Dpy"; */
+"JaH-HP-Dpy.text" = "KD 370";
+
+/* Class = "UILabel"; text = "Taping On Star Rate The Seller Service"; ObjectID = "Ji6-ix-weX"; */
+"Ji6-ix-weX.text" = "Taping On Star Rate The Seller Service";
+
+/* Class = "UILabel"; text = "10k+ Ratings"; ObjectID = "Jje-lN-1qh"; */
+"Jje-lN-1qh.text" = "10k+ Ratings";
+
+/* Class = "UILabel"; text = "Diet Package"; ObjectID = "K4n-Cb-S09"; */
+"K4n-Cb-S09.text" = "Diet Package";
+
+/* Class = "UILabel"; text = "cm"; ObjectID = "KY5-2U-2Gu"; */
+"KY5-2U-2Gu.text" = "cm";
+
+/* Class = "UILabel"; text = "Sun"; ObjectID = "Kot-Kb-NBc"; */
+"Kot-Kb-NBc.text" = "Sun";
+
+/* Class = "UILabel"; text = "Mon"; ObjectID = "KuL-W7-EGe"; */
+"KuL-W7-EGe.text" = "Mon";
+
+/* Class = "UILabel"; text = "Item Total"; ObjectID = "LtD-TK-dqA"; */
+"LtD-TK-dqA.text" = "Item Total";
+
+/* Class = "UILabel"; text = "WLCM10"; ObjectID = "MaC-I3-ns1"; */
+"MaC-I3-ns1.text" = "WLCM10";
+
+/* Class = "UILabel"; text = "Amuse Cafe"; ObjectID = "Md2-CY-e2D"; */
+"Md2-CY-e2D.text" = "Amuse Cafe";
+
+/* Class = "UILabel"; text = "Sat"; ObjectID = "MmE-5Z-S2w"; */
+"MmE-5Z-S2w.text" = "Sat";
+
+/* Class = "UILabel"; text = "4.0"; ObjectID = "NAX-qP-i82"; */
+"NAX-qP-i82.text" = "4.0";
+
+/* Class = "UILabel"; text = "Delivery Fee"; ObjectID = "NSc-rL-qR0"; */
+"NSc-rL-qR0.text" = "Delivery Fee";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "NUc-ku-sqi"; */
+"NUc-ku-sqi.text" = "Discount";
+
+/* Class = "UILabel"; text = "-"; ObjectID = "NVD-Og-GFy"; */
+"NVD-Og-GFy.text" = "-";
+
+/* Class = "UIButton"; normalTitle = "Send Link"; ObjectID = "O2d-MZ-miJ"; */
+"O2d-MZ-miJ.normalTitle" = "Send Link";
+
+/* Class = "UILabel"; text = "Sat"; ObjectID = "OGA-xU-yoG"; */
+"OGA-xU-yoG.text" = "Sat";
+
+/* Class = "UILabel"; text = "KD 1000"; ObjectID = "OGW-5B-7U3"; */
+"OGW-5B-7U3.text" = "KD 1000";
+
+/* Class = "UILabel"; text = "-"; ObjectID = "OVr-ef-8TM"; */
+"OVr-ef-8TM.text" = "-";
+
+/* Class = "UILabel"; text = "KD 1000"; ObjectID = "OXh-cc-Xcq"; */
+"OXh-cc-Xcq.text" = "KD 1000";
+
+/* Class = "UILabel"; text = "Rate Restaurants"; ObjectID = "Oel-Hh-446"; */
+"Oel-Hh-446.text" = "Rate Restaurants";
+
+/* Class = "UILabel"; text = "Select Time"; ObjectID = "Of0-7v-bU2"; */
+"Of0-7v-bU2.text" = "Select Time";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consectetur adip.. More"; ObjectID = "Ptz-oa-wAa"; */
+"Ptz-oa-wAa.text" = "Lorem ipsum dolor sit amet, consectetur adip.. More";
+
+/* Class = "UILabel"; text = "Your ideal daily caloric intake"; ObjectID = "Q1K-kC-324"; */
+"Q1K-kC-324.text" = "Your ideal daily caloric intake";
+
+/* Class = "UILabel"; text = "Apple Pay"; ObjectID = "Q2a-P3-dq5"; */
+"Q2a-P3-dq5.text" = "Apple Pay";
+
+/* Class = "UILabel"; text = "14g"; ObjectID = "Q3v-NK-fZW"; */
+"Q3v-NK-fZW.text" = "14g";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "QH6-Yj-Kwa"; */
+"QH6-Yj-Kwa.normalTitle" = "Submit";
+
+/* Class = "UIButton"; normalTitle = "Checkout"; ObjectID = "QLa-fl-uFM"; */
+"QLa-fl-uFM.normalTitle" = "Checkout";
+
+/* Class = "UILabel"; text = "Protein"; ObjectID = "QiJ-c5-Cpx"; */
+"QiJ-c5-Cpx.text" = "Protein";
+
+/* Class = "UILabel"; text = "Amuse Cafe"; ObjectID = "Qmy-CT-Fgu"; */
+"Qmy-CT-Fgu.text" = "Amuse Cafe";
+
+/* Class = "UILabel"; text = "Target Weight"; ObjectID = "QxZ-5B-RR7"; */
+"QxZ-5B-RR7.text" = "Target Weight";
+
+/* Class = "UILabel"; text = "N/A"; ObjectID = "R3q-og-DpK"; */
+"R3q-og-DpK.text" = "N/A";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "R69-sB-s58"; */
+"R69-sB-s58.text" = "KD 400";
+
+/* Class = "UILabel"; text = "Payment Method"; ObjectID = "RNw-XY-l6i"; */
+"RNw-XY-l6i.text" = "Payment Method";
+
+/* Class = "UILabel"; text = "Home"; ObjectID = "S8u-MV-L9O"; */
+"S8u-MV-L9O.text" = "Home";
+
+/* Class = "UILabel"; text = "Survey"; ObjectID = "SXt-vU-9xI"; */
+"SXt-vU-9xI.text" = "Survey";
+
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "Seg-z0-2eS"; */
+"Seg-z0-2eS.normalTitle" = "Back";
+
+/* Class = "UITextField"; placeholder = "Enter Mobile Number"; ObjectID = "Ske-9g-g4T"; */
+"Ske-9g-g4T.placeholder" = "Enter Mobile Number";
+
+/* Class = "UILabel"; text = "Based on the information you provided you should not exceed the below daily calorie limit to reach your goals."; ObjectID = "TNA-M5-iLw"; */
+"TNA-M5-iLw.text" = "Based on the information you provided you should not exceed the below daily calorie limit to reach your goals.";
+
+/* Class = "UILabel"; text = "Admin Package"; ObjectID = "TOq-cP-NUN"; */
+"TOq-cP-NUN.text" = "Admin Package";
+
+/* Class = "UILabel"; text = "Let's get to know you better!"; ObjectID = "Tea-97-pHC"; */
+"Tea-97-pHC.text" = "Let's get to know you better!";
+
+/* Class = "UILabel"; text = "4.0  |  10k+ Ratings"; ObjectID = "Tim-zb-cwk"; */
+"Tim-zb-cwk.text" = "4.0  |  10k+ Ratings";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "TtP-xu-1wf"; */
+"TtP-xu-1wf.text" = "KD 370";
+
+/* Class = "UIButton"; normalTitle = "+965"; ObjectID = "Tz3-cZ-qge"; */
+"Tz3-cZ-qge.normalTitle" = "+965";
+
+/* Class = "UILabel"; text = "20 days left"; ObjectID = "U9P-y9-TEM"; */
+"U9P-y9-TEM.text" = "20 days left";
+
+/* Class = "UILabel"; text = "1121"; ObjectID = "Utq-yw-vGd"; */
+"Utq-yw-vGd.text" = "1121";
+
+/* Class = "UILabel"; text = "What Is Your Fitness Goal"; ObjectID = "UuE-AK-LNH"; */
+"UuE-AK-LNH.text" = "What Is Your Fitness Goal";
+
+/* Class = "UILabel"; text = "Full Menu"; ObjectID = "VjO-Iu-DOY"; */
+"VjO-Iu-DOY.text" = "Full Menu";
+
+/* Class = "UILabel"; text = "Amuse Cafe"; ObjectID = "Vos-c2-c3A"; */
+"Vos-c2-c3A.text" = "Amuse Cafe";
+
+/* Class = "UILabel"; text = "Gain Weight"; ObjectID = "WA7-1S-VBC"; */
+"WA7-1S-VBC.text" = "Gain Weight";
+
+/* Class = "UILabel"; text = "Wed"; ObjectID = "WAr-rn-bPd"; */
+"WAr-rn-bPd.text" = "Wed";
+
+/* Class = "UILabel"; text = "Chicken Soup"; ObjectID = "WPW-6B-BqF"; */
+"WPW-6B-BqF.text" = "Chicken Soup";
+
+/* Class = "UILabel"; text = "I barely exercise or don't at all"; ObjectID = "Wak-ie-jrb"; */
+"Wak-ie-jrb.text" = "I barely exercise or don't at all";
+
+/* Class = "UILabel"; text = "(57g)"; ObjectID = "WeN-AS-JpZ"; */
+"WeN-AS-JpZ.text" = "(57g)";
+
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "X0K-cN-clg"; */
+"X0K-cN-clg.normalTitle" = "Back";
+
+/* Class = "UILabel"; text = "No Restaurant Found!"; ObjectID = "XKk-GI-xOw"; */
+"XKk-GI-xOw.text" = "No Restaurant Found!";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "XgL-Ul-oxd"; */
+"XgL-Ul-oxd.normalTitle" = "Save";
+
+/* Class = "UILabel"; text = "- KD 40"; ObjectID = "Xk2-Y1-Wpq"; */
+"Xk2-Y1-Wpq.text" = "- KD 40";
+
+/* Class = "UIButton"; normalTitle = "Show all Restaurant"; ObjectID = "Xqm-t8-OPF"; */
+"Xqm-t8-OPF.normalTitle" = "Show all Restaurant";
+
+/* Class = "UILabel"; text = "Matching Plans (3)"; ObjectID = "Xth-ms-P1t"; */
+"Xth-ms-P1t.text" = "Matching Plans (3)";
+
+/* Class = "UILabel"; text = "Indirapuram  |  2.0"; ObjectID = "YHH-Uy-5vg"; */
+"YHH-Uy-5vg.text" = "Indirapuram  |  2.0";
+
+/* Class = "UILabel"; text = "Activity"; ObjectID = "YKW-G0-CwD"; */
+"YKW-G0-CwD.text" = "Activity";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "YP3-oY-OgQ"; */
+"YP3-oY-OgQ.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "Fiber"; ObjectID = "ZFb-nb-pyf"; */
+"ZFb-nb-pyf.text" = "Fiber";
+
+/* Class = "UILabel"; text = "Migrate Package"; ObjectID = "ZKw-nk-Zgx"; */
+"ZKw-nk-Zgx.text" = "Migrate Package";
+
+/* Class = "UILabel"; text = "Survey"; ObjectID = "Zfe-CK-pzd"; */
+"Zfe-CK-pzd.text" = "Survey";
+
+/* Class = "UIButton"; normalTitle = "Select Address"; ObjectID = "aG4-KE-TaK"; */
+"aG4-KE-TaK.normalTitle" = "Select Address";
+
+/* Class = "UILabel"; text = "Let's get to know you better!"; ObjectID = "agO-jc-lCh"; */
+"agO-jc-lCh.text" = "Let's get to know you better!";
+
+/* Class = "UILabel"; text = "Select Time"; ObjectID = "anT-aA-f8W"; */
+"anT-aA-f8W.text" = "Select Time";
+
+/* Class = "UILabel"; text = "Explore 1450 Cal/day meal plans"; ObjectID = "asn-K3-b3m"; */
+"asn-K3-b3m.text" = "Explore 1450 Cal/day meal plans";
+
+/* Class = "UITextField"; placeholder = "HH:MM"; ObjectID = "azt-Qy-Njd"; */
+"azt-Qy-Njd.placeholder" = "HH:MM";
+
+/* Class = "UITextField"; placeholder = "Apply Promocode"; ObjectID = "b59-Gz-QAJ"; */
+"b59-Gz-QAJ.placeholder" = "Apply Promocode";
+
+/* Class = "UILabel"; text = "Survey"; ObjectID = "bOU-0n-zTj"; */
+"bOU-0n-zTj.text" = "Survey";
+
+/* Class = "UIButton"; normalTitle = "Change"; ObjectID = "bTe-se-knF"; */
+"bTe-se-knF.normalTitle" = "Change";
+
+/* Class = "UILabel"; text = "Package Restaurant"; ObjectID = "bWT-En-8EP"; */
+"bWT-En-8EP.text" = "Package Restaurant";
+
+/* Class = "UILabel"; text = "50% OFF"; ObjectID = "bYN-Ee-XZ7"; */
+"bYN-Ee-XZ7.text" = "50% OFF";
+
+/* Class = "UILabel"; text = "Step 4/5"; ObjectID = "beL-7n-fjM"; */
+"beL-7n-fjM.text" = "Step 4/5";
+
+/* Class = "UILabel"; text = "Survey"; ObjectID = "bod-99-pFp"; */
+"bod-99-pFp.text" = "Survey";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "bzX-Ka-n8E"; */
+"bzX-Ka-n8E.text" = "KD 400";
+
+/* Class = "UILabel"; text = "Cart"; ObjectID = "cDd-KN-jr4"; */
+"cDd-KN-jr4.text" = "Cart";
+
+/* Class = "UILabel"; text = "kg"; ObjectID = "cnc-dj-QXT"; */
+"cnc-dj-QXT.text" = "kg";
+
+/* Class = "UILabel"; text = "310 kcal"; ObjectID = "cuT-nO-Pw5"; */
+"cuT-nO-Pw5.text" = "310 kcal";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "d1r-zx-hcR"; */
+"d1r-zx-hcR.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy"; ObjectID = "d49-bB-SVb"; */
+"d49-bB-SVb.text" = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy";
+
+/* Class = "UILabel"; text = "Here's what we think :"; ObjectID = "dGP-q8-QQ8"; */
+"dGP-q8-QQ8.text" = "Here's what we think :";
+
+/* Class = "UILabel"; text = "1450"; ObjectID = "dUk-va-0DF"; */
+"dUk-va-0DF.text" = "1450";
+
+/* Class = "UILabel"; text = "Migrate"; ObjectID = "dZr-pJ-H8C"; */
+"dZr-pJ-H8C.text" = "Migrate";
+
+/* Class = "UILabel"; text = "Fat"; ObjectID = "e3v-UJ-7cu"; */
+"e3v-UJ-7cu.text" = "Fat";
+
+/* Class = "UILabel"; text = "Add Address"; ObjectID = "eHB-Jo-lKD"; */
+"eHB-Jo-lKD.text" = "Add Address";
+
+/* Class = "UILabel"; text = "Indirapuram  |  2.0"; ObjectID = "eIk-Jr-2NN"; */
+"eIk-Jr-2NN.text" = "Indirapuram  |  2.0";
+
+/* Class = "UILabel"; text = "Restaurant is not accepting order today"; ObjectID = "f2m-yn-2tG"; */
+"f2m-yn-2tG.text" = "Restaurant is not accepting order today";
+
+/* Class = "UILabel"; text = "Amount"; ObjectID = "f8Q-Pi-9Em"; */
+"f8Q-Pi-9Em.text" = "Amount";
+
+/* Class = "UILabel"; text = "Fri"; ObjectID = "fJl-Er-CtG"; */
+"fJl-Er-CtG.text" = "Fri";
+
+/* Class = "UILabel"; text = "Rate Order"; ObjectID = "fQH-aV-uwW"; */
+"fQH-aV-uwW.text" = "Rate Order";
+
+/* Class = "UILabel"; text = "Amount to Pay"; ObjectID = "fVJ-mB-2kh"; */
+"fVJ-mB-2kh.text" = "Amount to Pay";
+
+/* Class = "UILabel"; text = "32%"; ObjectID = "g9a-16-ZJ4"; */
+"g9a-16-ZJ4.text" = "32%";
+
+/* Class = "UIButton"; normalTitle = "Select Address"; ObjectID = "gBA-40-h0H"; */
+"gBA-40-h0H.normalTitle" = "Select Address";
+
+/* Class = "UILabel"; text = "Filter by"; ObjectID = "gTe-Zr-cs8"; */
+"gTe-Zr-cs8.text" = "Filter by";
+
+/* Class = "UILabel"; text = "My Age"; ObjectID = "glD-6y-EsH"; */
+"glD-6y-EsH.text" = "My Age";
+
+/* Class = "UILabel"; text = "Protein"; ObjectID = "gsQ-Hu-JPA"; */
+"gsQ-Hu-JPA.text" = "Protein";
+
+/* Class = "UILabel"; text = "Present Weight"; ObjectID = "hnG-SF-htW"; */
+"hnG-SF-htW.text" = "Present Weight";
+
+/* Class = "UILabel"; text = "Weekly"; ObjectID = "iJJ-7Z-WfY"; */
+"iJJ-7Z-WfY.text" = "Weekly";
+
+/* Class = "UILabel"; text = "C-142, C Block, Noida, Sec-62"; ObjectID = "iWw-tJ-AaB"; */
+"iWw-tJ-AaB.text" = "C-142, C Block, Noida, Sec-62";
+
+/* Class = "UILabel"; text = "Indirapuram | 2.0 kms"; ObjectID = "iY4-S3-1cv"; */
+"iY4-S3-1cv.text" = "Indirapuram | 2.0 kms";
+
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "itu-Iv-uE6"; */
+"itu-Iv-uE6.normalTitle" = "Back";
+
+/* Class = "UILabel"; text = "March"; ObjectID = "iuG-6E-xiW"; */
+"iuG-6E-xiW.text" = "March";
+
+/* Class = "UILabel"; text = "Carbs"; ObjectID = "jBk-hL-Jn5"; */
+"jBk-hL-Jn5.text" = "Carbs";
+
+/* Class = "UILabel"; text = "Total Amount"; ObjectID = "jPs-Px-7VF"; */
+"jPs-Px-7VF.text" = "Total Amount";
+
+/* Class = "UILabel"; text = "My Gender"; ObjectID = "jTK-pI-iqI"; */
+"jTK-pI-iqI.text" = "My Gender";
+
+/* Class = "UILabel"; text = "Other"; ObjectID = "jgh-HO-qVa"; */
+"jgh-HO-qVa.text" = "Other";
+
+/* Class = "UITextField"; placeholder = "Last Name"; ObjectID = "jqZ-P4-yCE"; */
+"jqZ-P4-yCE.placeholder" = "Last Name";
+
+/* Class = "UILabel"; text = "(84g)"; ObjectID = "k6V-Ni-Ypb"; */
+"k6V-Ni-Ypb.text" = "(84g)";
+
+/* Class = "UILabel"; text = "Substitute"; ObjectID = "m93-rA-ttW"; */
+"m93-rA-ttW.text" = "Substitute";
+
+/* Class = "UILabel"; text = "Restaurants"; ObjectID = "mLq-aF-7Y0"; */
+"mLq-aF-7Y0.text" = "Restaurants";
+
+/* Class = "UILabel"; text = "C-142, C Block, Noida, Sec-62"; ObjectID = "mef-Rt-bDZ"; */
+"mef-Rt-bDZ.text" = "C-142, C Block, Noida, Sec-62";
+
+/* Class = "UILabel"; text = "Let's get to know you better!"; ObjectID = "mhK-eC-f3Y"; */
+"mhK-eC-f3Y.text" = "Let's get to know you better!";
+
+/* Class = "UIButton"; normalTitle = "Pay"; ObjectID = "n7q-U2-o5b"; */
+"n7q-U2-o5b.normalTitle" = "Pay";
+
+/* Class = "UILabel"; text = "Amuse Cafe"; ObjectID = "pgA-0V-SWx"; */
+"pgA-0V-SWx.text" = "Amuse Cafe";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "pqf-nK-Ioc"; */
+"pqf-nK-Ioc.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "14g"; ObjectID = "qD5-rI-DKf"; */
+"qD5-rI-DKf.text" = "14g";
+
+/* Class = "UILabel"; text = "Female"; ObjectID = "qUg-dD-GGj"; */
+"qUg-dD-GGj.text" = "Female";
+
+/* Class = "UILabel"; text = "Indirapuram"; ObjectID = "qvn-ri-LsH"; */
+"qvn-ri-LsH.text" = "Indirapuram";
+
+/* Class = "UILabel"; text = "Tell us about your physical"; ObjectID = "r5A-KK-Y15"; */
+"r5A-KK-Y15.text" = "Tell us about your physical";
+
+/* Class = "UILabel"; text = "Select upto 3 items"; ObjectID = "rZe-1B-ExT"; */
+"rZe-1B-ExT.text" = "Select upto 3 items";
+
+/* Class = "UILabel"; text = "Subscription ends"; ObjectID = "reh-qe-6QN"; */
+"reh-qe-6QN.text" = "Subscription ends";
+
+/* Class = "UILabel"; text = "No Item Found!"; ObjectID = "rst-HU-723"; */
+"rst-HU-723.text" = "No Item Found!";
+
+/* Class = "UILabel"; text = "Thu"; ObjectID = "ryd-kP-9WA"; */
+"ryd-kP-9WA.text" = "Thu";
+
+/* Class = "UILabel"; text = "Detail"; ObjectID = "t2Y-sq-dcV"; */
+"t2Y-sq-dcV.text" = "Detail";
+
+/* Class = "UILabel"; text = "Let's get to know you better!"; ObjectID = "tJr-gU-BkJ"; */
+"tJr-gU-BkJ.text" = "Let's get to know you better!";
+
+/* Class = "UILabel"; text = "Survey"; ObjectID = "tOh-OG-b84"; */
+"tOh-OG-b84.text" = "Survey";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "uUy-Ly-OCe"; */
+"uUy-Ly-OCe.text" = "KD 370";
+
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "ubT-g0-1Zx"; */
+"ubT-g0-1Zx.normalTitle" = "Back";
+
+/* Class = "UIButton"; normalTitle = "Checkout"; ObjectID = "ujp-KS-tf5"; */
+"ujp-KS-tf5.normalTitle" = "Checkout";
+
+/* Class = "UILabel"; text = "Total Amount"; ObjectID = "v1b-e9-jar"; */
+"v1b-e9-jar.text" = "Total Amount";
+
+/* Class = "UILabel"; text = "Detail"; ObjectID = "vJc-Jd-Gub"; */
+"vJc-Jd-Gub.text" = "Detail";
+
+/* Class = "UILabel"; text = "Step 5/5"; ObjectID = "vJu-Z3-asT"; */
+"vJu-Z3-asT.text" = "Step 5/5";
+
+/* Class = "UILabel"; text = "My Main goal is to maintain my current weight and to stay healthy."; ObjectID = "vQm-of-hHc"; */
+"vQm-of-hHc.text" = "My Main goal is to maintain my current weight and to stay healthy.";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna"; ObjectID = "vWz-ie-GZf"; */
+"vWz-ie-GZf.text" = "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna";
+
+/* Class = "UILabel"; text = "Let's get to know you better!"; ObjectID = "vhU-5P-Bnj"; */
+"vhU-5P-Bnj.text" = "Let's get to know you better!";
+
+/* Class = "UILabel"; text = "Promocode Applied"; ObjectID = "vkz-bA-Ys7"; */
+"vkz-bA-Ys7.text" = "Promocode Applied";
+
+/* Class = "UILabel"; text = "Select Start Date"; ObjectID = "w1f-L1-wDB"; */
+"w1f-L1-wDB.text" = "Select Start Date";
+
+/* Class = "UITextField"; placeholder = "HH:MM"; ObjectID = "w42-PA-N1b"; */
+"w42-PA-N1b.placeholder" = "HH:MM";
+
+/* Class = "UIButton"; normalTitle = "Continue"; ObjectID = "wfS-wE-27P"; */
+"wfS-wE-27P.normalTitle" = "Continue";
+
+/* Class = "UILabel"; text = "Home"; ObjectID = "wjm-j7-3U7"; */
+"wjm-j7-3U7.text" = "Home";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "x1G-Kl-xWG"; */
+"x1G-Kl-xWG.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "Weekly"; ObjectID = "xVt-Ci-54s"; */
+"xVt-Ci-54s.text" = "Weekly";
+
+/* Class = "UILabel"; text = "Physical Information"; ObjectID = "y8X-Jb-uzJ"; */
+"y8X-Jb-uzJ.text" = "Physical Information";
+
+/* Class = "UITextField"; placeholder = "DD/MM/YYYY"; ObjectID = "zBn-hX-RmC"; */
+"zBn-hX-RmC.placeholder" = "DD/MM/YYYY";
+
+/* Class = "UILabel"; text = "Restaurant Rating"; ObjectID = "zRG-3s-h7p"; */
+"zRG-3s-h7p.text" = "Restaurant Rating";
+
+/* Class = "UILabel"; text = "Select Start Date"; ObjectID = "zWN-p8-OJF"; */
+"zWN-p8-OJF.text" = "Select Start Date";

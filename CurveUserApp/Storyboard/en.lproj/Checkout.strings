@@ -1,0 +1,600 @@
+
+/* Class = "UILabel"; text = "Track"; ObjectID = "00A-co-4Sp"; */
+"00A-co-4Sp.text" = "Track";
+
+/* Class = "UIButton"; normalTitle = "Save Address"; ObjectID = "01B-PZ-mcI"; */
+"01B-PZ-mcI.normalTitle" = "Save Address";
+
+/* Class = "UILabel"; text = "Order Type"; ObjectID = "0Kf-cH-fc1"; */
+"0Kf-cH-fc1.text" = "Order Type";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "0Se-0B-ktS"; */
+"0Se-0B-ktS.text" = "KD 400";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "0Wc-dk-T3B"; */
+"0Wc-dk-T3B.normalTitle" = "Apply";
+
+/* Class = "UILabel"; text = "Track"; ObjectID = "1Dv-cu-cw1"; */
+"1Dv-cu-cw1.text" = "Track";
+
+/* Class = "UILabel"; text = "Silver Spoons"; ObjectID = "2BB-1M-juK"; */
+"2BB-1M-juK.text" = "Silver Spoons";
+
+/* Class = "UILabel"; text = "Home |  Sarfabad XYZ street, Noida"; ObjectID = "2He-uc-2XO"; */
+"2He-uc-2XO.text" = "Home |  Sarfabad XYZ street, Noida";
+
+/* Class = "UILabel"; text = "WELCOME20"; ObjectID = "2eu-N6-mbr"; */
+"2eu-N6-mbr.text" = "WELCOME20";
+
+/* Class = "UILabel"; text = "Amount to Pay"; ObjectID = "38P-6b-QLN"; */
+"38P-6b-QLN.text" = "Amount to Pay";
+
+/* Class = "UILabel"; text = "Rate Order"; ObjectID = "3Pq-Hu-kXt"; */
+"3Pq-Hu-kXt.text" = "Rate Order";
+
+/* Class = "UILabel"; text = "X 1"; ObjectID = "3oR-GY-9d3"; */
+"3oR-GY-9d3.text" = "X 1";
+
+/* Class = "UIButton"; normalTitle = "Schedule"; ObjectID = "4Ae-oj-3OU"; */
+"4Ae-oj-3OU.normalTitle" = "Schedule";
+
+/* Class = "UILabel"; text = "- KD 0"; ObjectID = "4eI-u0-Eum"; */
+"4eI-u0-Eum.text" = "- KD 0";
+
+/* Class = "UILabel"; text = "Payment Method"; ObjectID = "4q2-Yn-eFZ"; */
+"4q2-Yn-eFZ.text" = "Payment Method";
+
+/* Class = "UILabel"; text = "24 feb 2024 I 10 PM"; ObjectID = "51d-Vm-jtb"; */
+"51d-Vm-jtb.text" = "24 feb 2024 I 10 PM";
+
+/* Class = "UILabel"; text = "Checkout"; ObjectID = "5U5-72-ong"; */
+"5U5-72-ong.text" = "Checkout";
+
+/* Class = "UILabel"; text = "Select a time"; ObjectID = "60j-Pq-UK5"; */
+"60j-Pq-UK5.text" = "Select a time";
+
+/* Class = "UILabel"; text = "C-142, C Block, Noida, Sec-62 C-142, C Block, Noida, Sec-62"; ObjectID = "6NZ-lC-N0L"; */
+"6NZ-lC-N0L.text" = "C-142, C Block, Noida, Sec-62 C-142, C Block, Noida, Sec-62";
+
+/* Class = "UILabel"; text = "Write A Review Restaurant and Food"; ObjectID = "6i1-sD-ASC"; */
+"6i1-sD-ASC.text" = "Write A Review Restaurant and Food";
+
+/* Class = "UITextField"; placeholder = "Enter Your Label"; ObjectID = "7kW-Gz-lCW"; */
+"7kW-Gz-lCW.placeholder" = "Enter Your Label";
+
+/* Class = "UILabel"; text = "Order Delivering By"; ObjectID = "7sF-vu-nNA"; */
+"7sF-vu-nNA.text" = "Order Delivering By";
+
+/* Class = "UILabel"; text = "Completed"; ObjectID = "8YY-JE-Piy"; */
+"8YY-JE-Piy.text" = "Completed";
+
+/* Class = "UILabel"; text = "How was your experience with delivery person"; ObjectID = "8eI-oL-pBJ"; */
+"8eI-oL-pBJ.text" = "How was your experience with delivery person";
+
+/* Class = "UILabel"; text = "Item 1"; ObjectID = "8vP-p6-BlX"; */
+"8vP-p6-BlX.text" = "Item 1";
+
+/* Class = "UILabel"; text = "N/A"; ObjectID = "9X5-jq-riT"; */
+"9X5-jq-riT.text" = "N/A";
+
+/* Class = "UILabel"; text = "Lorem Ipsum is simply dummy text of the printing."; ObjectID = "9di-HQ-EOQ"; */
+"9di-HQ-EOQ.text" = "Lorem Ipsum is simply dummy text of the printing.";
+
+/* Class = "UITextField"; placeholder = "Landmark & Area Name"; ObjectID = "9oH-fd-xcr"; */
+"9oH-fd-xcr.placeholder" = "Landmark & Area Name";
+
+/* Class = "UILabel"; text = "How was your experience with delivery person"; ObjectID = "ADW-3l-Nx3"; */
+"ADW-3l-Nx3.text" = "How was your experience with delivery person";
+
+/* Class = "UILabel"; text = "Rate given by you"; ObjectID = "AWd-1u-q3J"; */
+"AWd-1u-q3J.text" = "Rate given by you";
+
+/* Class = "UILabel"; text = "Order Detail"; ObjectID = "B02-oq-l6R"; */
+"B02-oq-l6R.text" = "Order Detail";
+
+/* Class = "UILabel"; text = "Item 1"; ObjectID = "BRR-4w-DVv"; */
+"BRR-4w-DVv.text" = "Item 1";
+
+/* Class = "UILabel"; text = "m"; ObjectID = "BRs-G5-Tix"; */
+"BRs-G5-Tix.text" = "m";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "BZv-yL-Anh"; */
+"BZv-yL-Anh.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = "Matar Panner"; ObjectID = "BdI-NW-1Lu"; */
+"BdI-NW-1Lu.text" = "Matar Panner";
+
+/* Class = "UITextField"; placeholder = "CVV"; ObjectID = "CNt-5t-Kk5"; */
+"CNt-5t-Kk5.placeholder" = "CVV";
+
+/* Class = "UILabel"; text = "No Address Found!"; ObjectID = "Cd0-JZ-N6t"; */
+"Cd0-JZ-N6t.text" = "No Address Found!";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "Cf4-MU-wkc"; */
+"Cf4-MU-wkc.text" = "4.5";
+
+/* Class = "UILabel"; text = "Lorem ipsum dolor sit amet, consetetur sadip elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."; ObjectID = "CxT-Sl-ZVM"; */
+"CxT-Sl-ZVM.text" = "Lorem ipsum dolor sit amet, consetetur sadip elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.";
+
+/* Class = "UILabel"; text = "Filter by"; ObjectID = "DOD-Nd-Wsz"; */
+"DOD-Nd-Wsz.text" = "Filter by";
+
+/* Class = "UILabel"; text = "Silver Spoons"; ObjectID = "Dlh-qV-bSA"; */
+"Dlh-qV-bSA.text" = "Silver Spoons";
+
+/* Class = "UILabel"; text = "Schedule"; ObjectID = "EOQ-ur-kbO"; */
+"EOQ-ur-kbO.text" = "Schedule";
+
+/* Class = "UILabel"; text = "Order Delivering By"; ObjectID = "FW5-ic-KGG"; */
+"FW5-ic-KGG.text" = "Order Delivering By";
+
+/* Class = "UITextField"; placeholder = "Apply Promocode"; ObjectID = "FZD-xb-zLF"; */
+"FZD-xb-zLF.placeholder" = "Apply Promocode";
+
+/* Class = "UILabel"; text = "C-142, C Block, Noida, Sec-62"; ObjectID = "G6x-8t-XtG"; */
+"G6x-8t-XtG.text" = "C-142, C Block, Noida, Sec-62";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "GE8-j9-gBW"; */
+"GE8-j9-gBW.text" = "Discount";
+
+/* Class = "UILabel"; text = "Loyality Point Applied"; ObjectID = "GgB-P5-1CL"; */
+"GgB-P5-1CL.text" = "Loyality Point Applied";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "H4X-l2-XQf"; */
+"H4X-l2-XQf.text" = "Discount";
+
+/* Class = "UILabel"; text = "Delivery Fee"; ObjectID = "HQb-Zh-83u"; */
+"HQb-Zh-83u.text" = "Delivery Fee";
+
+/* Class = "UIButton"; normalTitle = "Home"; ObjectID = "Hj2-5e-Sng"; */
+"Hj2-5e-Sng.normalTitle" = "Home";
+
+/* Class = "UILabel"; text = "Standard"; ObjectID = "I81-eW-uzo"; */
+"I81-eW-uzo.text" = "Standard";
+
+/* Class = "UILabel"; text = "Scheduled"; ObjectID = "IZc-RP-TU0"; */
+"IZc-RP-TU0.text" = "Scheduled";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "J4c-tR-5ID"; */
+"J4c-tR-5ID.text" = "KD 400";
+
+/* Class = "UIButton"; normalTitle = "Select Address"; ObjectID = "JHT-kA-S7B"; */
+"JHT-kA-S7B.normalTitle" = "Select Address";
+
+/* Class = "UITextField"; placeholder = "House No. & Floor"; ObjectID = "JLt-zx-IXF"; */
+"JLt-zx-IXF.placeholder" = "House No. & Floor";
+
+/* Class = "UITextField"; placeholder = "Card Holder Name"; ObjectID = "JSg-Zc-Azk"; */
+"JSg-Zc-Azk.placeholder" = "Card Holder Name";
+
+/* Class = "UILabel"; text = "9:21 AM"; ObjectID = "JZQ-P6-OdU"; */
+"JZQ-P6-OdU.text" = "9:21 AM";
+
+/* Class = "UILabel"; text = "Loyalty Points (232)"; ObjectID = "JvM-Dm-MKz"; */
+"JvM-Dm-MKz.text" = "Loyalty Points (232)";
+
+/* Class = "UILabel"; text = "Item Total"; ObjectID = "KE8-0Y-gyu"; */
+"KE8-0Y-gyu.text" = "Item Total";
+
+/* Class = "UILabel"; text = "Order Items"; ObjectID = "KZe-47-VL9"; */
+"KZe-47-VL9.text" = "Order Items";
+
+/* Class = "UITextField"; placeholder = "Building & Block No."; ObjectID = "LEe-8L-vJX"; */
+"LEe-8L-vJX.placeholder" = "Building & Block No.";
+
+/* Class = "UILabel"; text = "Cancelled"; ObjectID = "LQs-PU-9Qh"; */
+"LQs-PU-9Qh.text" = "Cancelled";
+
+/* Class = "UILabel"; text = "InActive"; ObjectID = "Ld7-Tk-yF0"; */
+"Ld7-Tk-yF0.text" = "InActive";
+
+/* Class = "UILabel"; text = "Card"; ObjectID = "LzW-H9-LoL"; */
+"LzW-H9-LoL.text" = "Card";
+
+/* Class = "UILabel"; text = "Bill Details"; ObjectID = "MUa-YR-ojR"; */
+"MUa-YR-ojR.text" = "Bill Details";
+
+/* Class = "UILabel"; text = "Your Ratings"; ObjectID = "MVv-eg-oLn"; */
+"MVv-eg-oLn.text" = "Your Ratings";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "Ms1-fj-kvl"; */
+"Ms1-fj-kvl.normalTitle" = "Apply";
+
+/* Class = "UILabel"; text = "Restaurant Rating"; ObjectID = "N7w-Ei-Y7C"; */
+"N7w-Ei-Y7C.text" = "Restaurant Rating";
+
+/* Class = "UILabel"; text = "Food Item Rating"; ObjectID = "NPi-T8-Kfc"; */
+"NPi-T8-Kfc.text" = "Food Item Rating";
+
+/* Class = "UILabel"; text = "Food Item Rating"; ObjectID = "NgZ-5q-19Z"; */
+"NgZ-5q-19Z.text" = "Food Item Rating";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "Ni4-H4-Lcr"; */
+"Ni4-H4-Lcr.text" = "Discount";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "OCI-m1-fci"; */
+"OCI-m1-fci.text" = "KD 400";
+
+/* Class = "UILabel"; text = "Order scheduled"; ObjectID = "PPU-V0-Wul"; */
+"PPU-V0-Wul.text" = "Order scheduled";
+
+/* Class = "UILabel"; text = "Item 1"; ObjectID = "PfC-DM-Pud"; */
+"PfC-DM-Pud.text" = "Item 1";
+
+/* Class = "UILabel"; text = "Rate Order"; ObjectID = "Poh-E5-VFs"; */
+"Poh-E5-VFs.text" = "Rate Order";
+
+/* Class = "UILabel"; text = "Lorem Ipsum is simply dummy text of the printing."; ObjectID = "Q2e-FS-nov"; */
+"Q2e-FS-nov.text" = "Lorem Ipsum is simply dummy text of the printing.";
+
+/* Class = "UILabel"; text = "Arriving in: 5 min"; ObjectID = "QFW-Go-LOs"; */
+"QFW-Go-LOs.text" = "Arriving in: 5 min";
+
+/* Class = "UILabel"; text = "Remove"; ObjectID = "QKS-AV-MU2"; */
+"QKS-AV-MU2.text" = "Remove";
+
+/* Class = "UILabel"; text = "Delivery Rating"; ObjectID = "QSW-gB-7hS"; */
+"QSW-gB-7hS.text" = "Delivery Rating";
+
+/* Class = "UILabel"; text = "24 Feb 2024, 10 AM"; ObjectID = "RpZ-Sx-G43"; */
+"RpZ-Sx-G43.text" = "24 Feb 2024, 10 AM";
+
+/* Class = "UILabel"; text = "KD 200"; ObjectID = "SZm-rq-unP"; */
+"SZm-rq-unP.text" = "KD 200";
+
+/* Class = "UILabel"; text = "Total Amount"; ObjectID = "Sbo-e9-bpO"; */
+"Sbo-e9-bpO.text" = "Total Amount";
+
+/* Class = "UILabel"; text = "Delivery Fee"; ObjectID = "Swq-Ex-CWm"; */
+"Swq-Ex-CWm.text" = "Delivery Fee";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "TBb-5j-hKP"; */
+"TBb-5j-hKP.text" = "KD 400";
+
+/* Class = "UILabel"; text = "Loyality Point Applied"; ObjectID = "TIl-Ki-3py"; */
+"TIl-Ki-3py.text" = "Loyality Point Applied";
+
+/* Class = "UITextField"; placeholder = "Card Number"; ObjectID = "TIz-fh-2iF"; */
+"TIz-fh-2iF.placeholder" = "Card Number";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "TWt-fq-l1Y"; */
+"TWt-fq-l1Y.text" = "KD 400";
+
+/* Class = "UILabel"; text = "- KD 0"; ObjectID = "Tjl-Cj-knB"; */
+"Tjl-Cj-knB.text" = "- KD 0";
+
+/* Class = "UILabel"; text = "N/A"; ObjectID = "To5-7u-7Uz"; */
+"To5-7u-7Uz.text" = "N/A";
+
+/* Class = "UILabel"; text = "WLCM10"; ObjectID = "Tuo-5U-AWt"; */
+"Tuo-5U-AWt.text" = "WLCM10";
+
+/* Class = "UILabel"; text = "1"; ObjectID = "U99-ll-Ejf"; */
+"U99-ll-Ejf.text" = "1";
+
+/* Class = "UIButton"; normalTitle = "Change"; ObjectID = "UcQ-G5-w7W"; */
+"UcQ-G5-w7W.normalTitle" = "Change";
+
+/* Class = "UILabel"; text = "Silver Spoons |  Sarfabad XYZ street, Noida"; ObjectID = "UrI-Eu-fNx"; */
+"UrI-Eu-fNx.text" = "Silver Spoons |  Sarfabad XYZ street, Noida";
+
+/* Class = "UILabel"; text = "h"; ObjectID = "VAb-uO-vKb"; */
+"VAb-uO-vKb.text" = "h";
+
+/* Class = "UILabel"; text = "Noida"; ObjectID = "VXi-56-f35"; */
+"VXi-56-f35.text" = "Noida";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "VfI-RE-j3B"; */
+"VfI-RE-j3B.normalTitle" = "Apply";
+
+/* Class = "UILabel"; text = ":"; ObjectID = "VwI-7G-wYe"; */
+"VwI-7G-wYe.text" = ":";
+
+/* Class = "UILabel"; text = "Chat"; ObjectID = "VzK-X4-LJK"; */
+"VzK-X4-LJK.text" = "Chat";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "WIK-7l-iV7"; */
+"WIK-7l-iV7.text" = "4.5";
+
+/* Class = "UILabel"; text = "Cancelled"; ObjectID = "WMe-u0-SNh"; */
+"WMe-u0-SNh.text" = "Cancelled";
+
+/* Class = "UILabel"; text = "Order scheduled"; ObjectID = "WUt-l4-9Fg"; */
+"WUt-l4-9Fg.text" = "Order scheduled";
+
+/* Class = "UILabel"; text = "Alauddin Khalji"; ObjectID = "Wdg-RN-yye"; */
+"Wdg-RN-yye.text" = "Alauddin Khalji";
+
+/* Class = "UILabel"; text = "Order Delivering By"; ObjectID = "Wk4-sV-UG4"; */
+"Wk4-sV-UG4.text" = "Order Delivering By";
+
+/* Class = "UILabel"; text = "Cancel Reason"; ObjectID = "Woo-1Q-cfZ"; */
+"Woo-1Q-cfZ.text" = "Cancel Reason";
+
+/* Class = "UILabel"; text = "N/A"; ObjectID = "XzX-Kd-tnc"; */
+"XzX-Kd-tnc.text" = "N/A";
+
+/* Class = "UIButton"; normalTitle = "Work"; ObjectID = "Y5y-TK-nD9"; */
+"Y5y-TK-nD9.normalTitle" = "Work";
+
+/* Class = "UILabel"; text = "Item Total"; ObjectID = "YCY-pP-62H"; */
+"YCY-pP-62H.text" = "Item Total";
+
+/* Class = "UITextField"; placeholder = "Enter Reason"; ObjectID = "YEs-rd-ztA"; */
+"YEs-rd-ztA.placeholder" = "Enter Reason";
+
+/* Class = "UILabel"; text = "Valid till: 29 Feb,2024"; ObjectID = "YLP-aL-K2e"; */
+"YLP-aL-K2e.text" = "Valid till: 29 Feb,2024";
+
+/* Class = "UILabel"; text = "Item Total"; ObjectID = "YLb-ej-9Qd"; */
+"YLb-ej-9Qd.text" = "Item Total";
+
+/* Class = "UILabel"; text = "Saved Addresses"; ObjectID = "ZKT-kR-Cz1"; */
+"ZKT-kR-Cz1.text" = "Saved Addresses";
+
+/* Class = "UIButton"; normalTitle = "Rate Order"; ObjectID = "ZLz-z4-Wio"; */
+"ZLz-z4-Wio.normalTitle" = "Rate Order";
+
+/* Class = "UILabel"; text = "Available Coupons"; ObjectID = "ZPh-Xi-O6l"; */
+"ZPh-Xi-O6l.text" = "Available Coupons";
+
+/* Class = "UILabel"; text = "Add Address Label"; ObjectID = "ZQb-oj-8zD"; */
+"ZQb-oj-8zD.text" = "Add Address Label";
+
+/* Class = "UITextField"; placeholder = "Exp Date"; ObjectID = "ZlO-ih-xLd"; */
+"ZlO-ih-xLd.placeholder" = "Exp Date";
+
+/* Class = "UILabel"; text = "- KD 0"; ObjectID = "Ztz-KS-WeB"; */
+"Ztz-KS-WeB.text" = "- KD 0";
+
+/* Class = "UILabel"; text = "KD 400"; ObjectID = "aCD-pj-dBz"; */
+"aCD-pj-dBz.text" = "KD 400";
+
+/* Class = "UIButton"; normalTitle = "Use this Card"; ObjectID = "aCV-4C-iIU"; */
+"aCV-4C-iIU.normalTitle" = "Use this Card";
+
+/* Class = "UILabel"; text = "1"; ObjectID = "b7b-IA-o08"; */
+"b7b-IA-o08.text" = "1";
+
+/* Class = "UILabel"; text = "Write A Review for Driver"; ObjectID = "bGI-HH-Fjy"; */
+"bGI-HH-Fjy.text" = "Write A Review for Driver";
+
+/* Class = "UILabel"; text = "Write A Review for Driver"; ObjectID = "bLM-wE-TZa"; */
+"bLM-wE-TZa.text" = "Write A Review for Driver";
+
+/* Class = "UILabel"; text = "- KD 40"; ObjectID = "bXQ-Cr-dco"; */
+"bXQ-Cr-dco.text" = "- KD 40";
+
+/* Class = "UILabel"; text = "24 Feb 2024, 10 AM"; ObjectID = "bl9-cy-dX2"; */
+"bl9-cy-dX2.text" = "24 Feb 2024, 10 AM";
+
+/* Class = "UILabel"; text = "How was your experience with delivery person"; ObjectID = "bwW-D5-vgU"; */
+"bwW-D5-vgU.text" = "How was your experience with delivery person";
+
+/* Class = "UILabel"; text = "No Promocode Available!"; ObjectID = "bzh-RU-uFu"; */
+"bzh-RU-uFu.text" = "No Promocode Available!";
+
+/* Class = "UILabel"; text = "Delivered on"; ObjectID = "c2B-Um-UYw"; */
+"c2B-Um-UYw.text" = "Delivered on";
+
+/* Class = "UILabel"; text = "Select Payment Method"; ObjectID = "cu5-Gh-7b2"; */
+"cu5-Gh-7b2.text" = "Select Payment Method";
+
+/* Class = "UILabel"; text = "Promocode Applied"; ObjectID = "dRC-G7-m5A"; */
+"dRC-G7-m5A.text" = "Promocode Applied";
+
+/* Class = "UILabel"; text = "30-40 mins"; ObjectID = "dgG-O6-JXC"; */
+"dgG-O6-JXC.text" = "30-40 mins";
+
+/* Class = "UILabel"; text = "Restaurant Rating"; ObjectID = "dgO-Dr-jem"; */
+"dgO-Dr-jem.text" = "Restaurant Rating";
+
+/* Class = "UILabel"; text = "Rate given by you"; ObjectID = "e0k-yh-2Ni"; */
+"e0k-yh-2Ni.text" = "Rate given by you";
+
+/* Class = "UILabel"; text = "20 - 30 min"; ObjectID = "e0s-j9-YV1"; */
+"e0s-j9-YV1.text" = "20 - 30 min";
+
+/* Class = "UILabel"; text = "Order Detail"; ObjectID = "eeF-bN-nec"; */
+"eeF-bN-nec.text" = "Order Detail";
+
+/* Class = "UILabel"; text = "Are you sure you want to cancel the order?"; ObjectID = "f4x-wW-BTs"; */
+"f4x-wW-BTs.text" = "Are you sure you want to cancel the order?";
+
+/* Class = "UILabel"; text = "Bill Details"; ObjectID = "fDL-a7-Z2M"; */
+"fDL-a7-Z2M.text" = "Bill Details";
+
+/* Class = "UILabel"; text = "Amount to Pay"; ObjectID = "faK-ii-EeM"; */
+"faK-ii-EeM.text" = "Amount to Pay";
+
+/* Class = "UILabel"; text = "Add Card"; ObjectID = "faj-1O-ZUD"; */
+"faj-1O-ZUD.text" = "Add Card";
+
+/* Class = "UIButton"; normalTitle = "Continue"; ObjectID = "gC4-kH-xxn"; */
+"gC4-kH-xxn.normalTitle" = "Continue";
+
+/* Class = "UILabel"; text = "Arriving in: 5 min"; ObjectID = "gFP-pf-bcF"; */
+"gFP-pf-bcF.text" = "Arriving in: 5 min";
+
+/* Class = "UILabel"; text = "24 feb 2024 I 10 PM"; ObjectID = "gmt-R9-cxS"; */
+"gmt-R9-cxS.text" = "24 feb 2024 I 10 PM";
+
+/* Class = "UIButton"; normalTitle = "Rate Order"; ObjectID = "gpC-cK-t17"; */
+"gpC-cK-t17.normalTitle" = "Rate Order";
+
+/* Class = "UILabel"; text = "Reason 1"; ObjectID = "hH3-bN-r82"; */
+"hH3-bN-r82.text" = "Reason 1";
+
+/* Class = "UILabel"; text = "Restaurant Rating"; ObjectID = "haa-LL-MCO"; */
+"haa-LL-MCO.text" = "Restaurant Rating";
+
+/* Class = "UILabel"; text = "Restaurant Rating"; ObjectID = "hsX-pU-iMO"; */
+"hsX-pU-iMO.text" = "Restaurant Rating";
+
+/* Class = "UILabel"; text = "Alauddin Khalji"; ObjectID = "hsn-e7-RKi"; */
+"hsn-e7-RKi.text" = "Alauddin Khalji";
+
+/* Class = "UILabel"; text = "Delivery Fee"; ObjectID = "igk-pZ-Jz3"; */
+"igk-pZ-Jz3.text" = "Delivery Fee";
+
+/* Class = "UILabel"; text = "Paid Amount"; ObjectID = "jk6-te-UWW"; */
+"jk6-te-UWW.text" = "Paid Amount";
+
+/* Class = "UILabel"; text = "- KD 40"; ObjectID = "kH8-4I-iSC"; */
+"kH8-4I-iSC.text" = "- KD 40";
+
+/* Class = "UILabel"; text = "Item 1"; ObjectID = "kOf-nb-65C"; */
+"kOf-nb-65C.text" = "Item 1";
+
+/* Class = "UILabel"; text = "Enter Card Details"; ObjectID = "kwQ-pN-1c3"; */
+"kwQ-pN-1c3.text" = "Enter Card Details";
+
+/* Class = "UILabel"; text = "Alauddin Khalji"; ObjectID = "l82-Pd-fy2"; */
+"l82-Pd-fy2.text" = "Alauddin Khalji";
+
+/* Class = "UILabel"; text = "Apple Pay"; ObjectID = "m2b-5K-nDq"; */
+"m2b-5K-nDq.text" = "Apple Pay";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "mUq-W5-jCQ"; */
+"mUq-W5-jCQ.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = "On-Going"; ObjectID = "n9k-4f-r9c"; */
+"n9k-4f-r9c.text" = "On-Going";
+
+/* Class = "UILabel"; text = "Food Item Rating"; ObjectID = "nF8-Ia-3oa"; */
+"nF8-Ia-3oa.text" = "Food Item Rating";
+
+/* Class = "UILabel"; text = "How was your experience with delivery person"; ObjectID = "nHO-Im-WBv"; */
+"nHO-Im-WBv.text" = "How was your experience with delivery person";
+
+/* Class = "UILabel"; text = "Save Addresses"; ObjectID = "na7-G3-dNx"; */
+"na7-G3-dNx.text" = "Save Addresses";
+
+/* Class = "UILabel"; text = "- KD 40"; ObjectID = "ny8-hV-oWU"; */
+"ny8-hV-oWU.text" = "- KD 40";
+
+/* Class = "UILabel"; text = "C-142, C Block, Sec-62"; ObjectID = "obK-fl-HyQ"; */
+"obK-fl-HyQ.text" = "C-142, C Block, Sec-62";
+
+/* Class = "UILabel"; text = "Select Time"; ObjectID = "p49-CC-MTh"; */
+"p49-CC-MTh.text" = "Select Time";
+
+/* Class = "UILabel"; text = "KD 200"; ObjectID = "p5i-hq-b27"; */
+"p5i-hq-b27.text" = "KD 200";
+
+/* Class = "UILabel"; text = "Arriving in: 5 min"; ObjectID = "pMS-eC-Y02"; */
+"pMS-eC-Y02.text" = "Arriving in: 5 min";
+
+/* Class = "UILabel"; text = "You save extra 1 KD"; ObjectID = "pNq-LL-mKE"; */
+"pNq-LL-mKE.text" = "You save extra 1 KD";
+
+/* Class = "UILabel"; text = "60% OFF"; ObjectID = "qOA-34-aeH"; */
+"qOA-34-aeH.text" = "60% OFF";
+
+/* Class = "UILabel"; text = "Add New Address"; ObjectID = "quK-4S-0TS"; */
+"quK-4S-0TS.text" = "Add New Address";
+
+/* Class = "UILabel"; text = "Apply Promocode"; ObjectID = "r5G-VD-ibh"; */
+"r5G-VD-ibh.text" = "Apply Promocode";
+
+/* Class = "UILabel"; text = "Silver Spoons |  Sarfabad XYZ street, Noida"; ObjectID = "rac-ml-zd2"; */
+"rac-ml-zd2.text" = "Silver Spoons |  Sarfabad XYZ street, Noida";
+
+/* Class = "UILabel"; text = "Write A Review Restaurant and Food"; ObjectID = "s39-7n-yPc"; */
+"s39-7n-yPc.text" = "Write A Review Restaurant and Food";
+
+/* Class = "UILabel"; text = "Save Card for Future"; ObjectID = "s3a-rh-h5n"; */
+"s3a-rh-h5n.text" = "Save Card for Future";
+
+/* Class = "UILabel"; text = "KD 370"; ObjectID = "s5h-fE-cLO"; */
+"s5h-fE-cLO.text" = "KD 370";
+
+/* Class = "UILabel"; text = "Home"; ObjectID = "ss5-Ga-d5o"; */
+"ss5-Ga-d5o.text" = "Home";
+
+/* Class = "UILabel"; text = "Promocode"; ObjectID = "st3-mj-j8e"; */
+"st3-mj-j8e.text" = "Promocode";
+
+/* Class = "UILabel"; text = "9:21 AM"; ObjectID = "tGX-HX-9EO"; */
+"tGX-HX-9EO.text" = "9:21 AM";
+
+/* Class = "UILabel"; text = "Schedule Order"; ObjectID = "tH5-sI-99E"; */
+"tH5-sI-99E.text" = "Schedule Order";
+
+/* Class = "UILabel"; text = "Order Items"; ObjectID = "tK7-XJ-WdR"; */
+"tK7-XJ-WdR.text" = "Order Items";
+
+/* Class = "UIButton"; normalTitle = "Pay"; ObjectID = "tdY-bV-pog"; */
+"tdY-bV-pog.normalTitle" = "Pay";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "tnu-BF-bMr"; */
+"tnu-BF-bMr.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = "Track Order"; ObjectID = "tvU-au-gK4"; */
+"tvU-au-gK4.text" = "Track Order";
+
+/* Class = "UIButton"; normalTitle = "No"; ObjectID = "u8b-0z-Cz8"; */
+"u8b-0z-Cz8.normalTitle" = "No";
+
+/* Class = "UILabel"; text = "Home |  Sarfabad XYZ street, Noida"; ObjectID = "uBX-pd-iaN"; */
+"uBX-pd-iaN.text" = "Home |  Sarfabad XYZ street, Noida";
+
+/* Class = "UILabel"; text = "Delivery Time"; ObjectID = "uNH-dr-GCS"; */
+"uNH-dr-GCS.text" = "Delivery Time";
+
+/* Class = "UILabel"; text = "KWD 160"; ObjectID = "uNR-B5-HEg"; */
+"uNR-B5-HEg.text" = "KWD 160";
+
+/* Class = "UIButton"; normalTitle = "Other"; ObjectID = "uQr-aX-Qdh"; */
+"uQr-aX-Qdh.normalTitle" = "Other";
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "uYu-mI-mwR"; */
+"uYu-mI-mwR.normalTitle" = "Yes";
+
+/* Class = "UILabel"; text = "Bill Details"; ObjectID = "vUf-Rj-v7I"; */
+"vUf-Rj-v7I.text" = "Bill Details";
+
+/* Class = "UITextField"; placeholder = "Enter Promocode"; ObjectID = "vk3-zl-wt0"; */
+"vk3-zl-wt0.placeholder" = "Enter Promocode";
+
+/* Class = "UILabel"; text = "Food Item Rating"; ObjectID = "wSz-8U-MZE"; */
+"wSz-8U-MZE.text" = "Food Item Rating";
+
+/* Class = "UILabel"; text = "Delivered on"; ObjectID = "wnX-JK-5oW"; */
+"wnX-JK-5oW.text" = "Delivered on";
+
+/* Class = "UILabel"; text = "Completed"; ObjectID = "wyW-m2-tqP"; */
+"wyW-m2-tqP.text" = "Completed";
+
+/* Class = "UILabel"; text = "Work"; ObjectID = "xQM-9S-Mne"; */
+"xQM-9S-Mne.text" = "Work";
+
+/* Class = "UILabel"; text = "Your Ratings"; ObjectID = "xRT-f6-jT8"; */
+"xRT-f6-jT8.text" = "Your Ratings";
+
+/* Class = "UIButton"; normalTitle = "Change"; ObjectID = "xV1-Hx-vjZ"; */
+"xV1-Hx-vjZ.normalTitle" = "Change";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "xXB-Dx-X85"; */
+"xXB-Dx-X85.text" = "4.5";
+
+/* Class = "UIViewController"; title = "ChatVC"; ObjectID = "xdS-iz-xfc"; */
+"xdS-iz-xfc.title" = "ChatVC";
+
+/* Class = "UILabel"; text = "Loyality Point Applied"; ObjectID = "y5y-Ih-qxi"; */
+"y5y-Ih-qxi.text" = "Loyality Point Applied";
+
+/* Class = "UILabel"; text = "New Address"; ObjectID = "yDj-8M-qej"; */
+"yDj-8M-qej.text" = "New Address";
+
+/* Class = "UILabel"; text = "Delivery Rating"; ObjectID = "zCN-yj-YQ9"; */
+"zCN-yj-YQ9.text" = "Delivery Rating";
+
+/* Class = "UILabel"; text = "Apple Pay"; ObjectID = "zKD-rw-dG5"; */
+"zKD-rw-dG5.text" = "Apple Pay";
+
+/* Class = "UILabel"; text = "Select Date"; ObjectID = "zaU-xR-IrL"; */
+"zaU-xR-IrL.text" = "Select Date";
+
+/* Class = "UILabel"; text = "Past"; ObjectID = "zcS-Ib-ayS"; */
+"zcS-Ib-ayS.text" = "Past";
